@@ -1,7 +1,7 @@
 openapi: 3.1.0
 servers:
   - description: Production
-    url: 'https://api.codat.io'
+    url: "https://api.codat.io"
 info:
   title: Bill pay (synchronous solution)
   description: |-
@@ -41,7 +41,7 @@ info:
   contact:
     name: Codat
     email: support@codat.io
-  termsOfService: 'https://www.codat.io/legals/'
+  termsOfService: "https://www.codat.io/legals/"
 security:
   - auth_header: []
 x-speakeasy-retries:
@@ -99,11 +99,11 @@ tags:
   - name: Company information
     description: View company profile from the source platform.
   - name: Bills
-    description: 'Get, create, and update Bills.'
+    description: "Get, create, and update Bills."
   - name: Bill payments
-    description: 'Get, create, and update Bill payments.'
+    description: "Get, create, and update Bill payments."
   - name: Suppliers
-    description: 'Get, create, and update Suppliers.'
+    description: "Get, create, and update Suppliers."
   - name: Bank accounts
     description: Create a bank account for a given company's connection.
 paths:
@@ -113,12 +113,12 @@ paths:
       tags:
         - Companies
       responses:
-        '200':
+        "200":
           description: OK
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/Companies'
+                $ref: "#/components/schemas/Companies"
               examples:
                 One company:
                   value:
@@ -126,21 +126,21 @@ paths:
                       - id: 3fa85f64-5717-4562-b3fc-2c963f66afa6
                         name: My Test Company
                         description: My Test Company make testing software
-                        platform: ''
-                        redirect: 'https://link.codat.io/company/3fa85f64-5717-4562-b3fc-2c963f66afa6'
-                        lastSync: '2022-01-01T12:30:00.000Z'
+                        platform: ""
+                        redirect: "https://link.codat.io/company/3fa85f64-5717-4562-b3fc-2c963f66afa6"
+                        lastSync: "2022-01-01T12:30:00.000Z"
                         dataConnections:
                           - id: 51baa045-4836-4317-a42e-3542e991e581
                             integrationId: 1c312d69-e638-46d4-ad31-72e6c3ba8390
                             integrationKey: vjms
                             sourceId: 396c3158-5dd7-481b-a7c4-a795ca31792b
                             platformName: Pandle
-                            linkUrl: 'https://link-api.codat.io/companies/3fa85f64-5717-4562-b3fc-2c963f66afa6/connections/51baa045-4836-4317-a42e-3542e991e581/start'
+                            linkUrl: "https://link-api.codat.io/companies/3fa85f64-5717-4562-b3fc-2c963f66afa6/connections/51baa045-4836-4317-a42e-3542e991e581/start"
                             status: Linked
-                            lastSync: '2022-01-01T12:30:00.000Z'
-                            created: '2022-01-01T11:30:00Z'
+                            lastSync: "2022-01-01T12:30:00.000Z"
+                            created: "2022-01-01T11:30:00Z"
                             sourceType: Accounting
-                        created: '2022-01-01T11:30:00Z'
+                        created: "2022-01-01T11:30:00Z"
                         createdByUserName: Mike Smith
                         products:
                           - spend-insights
@@ -161,22 +161,22 @@ paths:
                     results:
                       - id: d1568dde-adf6-11ed-afa1-0242ac120002
                         name: Technicalium
-                        description: 'Technology services, including web and app design and development'
-                        platform: ''
-                        redirect: 'https://link.codat.io/company/d1568dde-adf6-11ed-afa1-0242ac120002'
-                        lastSync: '2022-01-01T12:30:00.000Z'
+                        description: "Technology services, including web and app design and development"
+                        platform: ""
+                        redirect: "https://link.codat.io/company/d1568dde-adf6-11ed-afa1-0242ac120002"
+                        lastSync: "2022-01-01T12:30:00.000Z"
                         dataConnections:
                           - id: 51baa045-4836-4317-a42e-3542e991e581
                             integrationId: 1c312d69-e638-46d4-ad31-72e6c3ba8390
                             integrationKey: vjms
                             sourceId: 396c3158-5dd7-481b-a7c4-a795ca31792b
                             platformName: Pandle
-                            linkUrl: 'https://link-api.codat.io/companies/d1568dde-adf6-11ed-afa1-0242ac120002/connections/51baa045-4836-4317-a42e-3542e991e581/start'
+                            linkUrl: "https://link-api.codat.io/companies/d1568dde-adf6-11ed-afa1-0242ac120002/connections/51baa045-4836-4317-a42e-3542e991e581/start"
                             status: Linked
-                            lastSync: '2022-01-01T12:30:00.000Z'
-                            created: '2022-01-01T11:30:00Z'
+                            lastSync: "2022-01-01T12:30:00.000Z"
+                            created: "2022-01-01T11:30:00Z"
                             sourceType: Accounting
-                        created: '2022-01-01T11:30:00Z'
+                        created: "2022-01-01T11:30:00Z"
                         createdByUserName: Joe Bloggs
                         products:
                           - spend-insights
@@ -185,9 +185,9 @@ paths:
                         referenceSubsidiaryCompanies: []
                       - id: ab12c58d-a678-4ebf-a159-ae99e1807bd0
                         name: Toft stores
-                        redirect: 'https://link.codat.io/company/ab12c58d-a678-4ebf-a159-ae99e1807bd0'
+                        redirect: "https://link.codat.io/company/ab12c58d-a678-4ebf-a159-ae99e1807bd0"
                         dataConnections: []
-                        created: '2022-11-10T10:45:18Z'
+                        created: "2022-11-10T10:45:18Z"
                         createdByUserName: Dan Tzabar
                         products:
                           - spend-insights
@@ -195,26 +195,26 @@ paths:
                           - id: c8d3af58-7011-47ce-b3f2-89faf300ef6d
                             name: Toft stores UK
                             links:
-                              portal: 'https://app.codat.io/companies/c8d3af58-7011-47ce-b3f2-89faf300ef6d/summary'
+                              portal: "https://app.codat.io/companies/c8d3af58-7011-47ce-b3f2-89faf300ef6d/summary"
                           - id: db94eddc-9212-4568-9b5c-3eab0e325913
                             name: Toft stores US
                             links:
-                              portal: 'https://app.codat.io/companies/db94eddc-9212-4568-9b5c-3eab0e325913/summary'
+                              portal: "https://app.codat.io/companies/db94eddc-9212-4568-9b5c-3eab0e325913/summary"
                       - id: c8d3af58-7011-47ce-b3f2-89faf300ef6d
                         name: Toft stores UK
-                        redirect: 'https://link.codat.io/company/c8d3af58-7011-47ce-b3f2-89faf300ef6d'
+                        redirect: "https://link.codat.io/company/c8d3af58-7011-47ce-b3f2-89faf300ef6d"
                         dataConnections:
                           - id: d5ab61b7-1ad0-46fd-9f9f-b6761047941e
                             integrationId: cc750323-5a47-4f28-8d8e-30fbbf2ce137
                             integrationKey: akxx
                             sourceId: 9815b998-024d-4415-a40b-89903b2cad6f
                             platformName: Oracle NetSuite
-                            linkUrl: 'https://link-api.codat.io/companies/c8d3af58-7011-47ce-b3f2-89faf300ef6d/connections/d5ab61b7-1ad0-46fd-9f9f-b6761047941e/start'
+                            linkUrl: "https://link-api.codat.io/companies/c8d3af58-7011-47ce-b3f2-89faf300ef6d/connections/d5ab61b7-1ad0-46fd-9f9f-b6761047941e/start"
                             status: Linked
-                            lastSync: '2022-01-01T12:30:00.000Z'
-                            created: '2022-01-01T11:30:00Z'
+                            lastSync: "2022-01-01T12:30:00.000Z"
+                            created: "2022-01-01T11:30:00Z"
                             sourceType: Accounting
-                        created: '2022-11-10T10:45:18Z'
+                        created: "2022-11-10T10:45:18Z"
                         createdByUserName: Dan Tzabar
                         products:
                           - lending
@@ -224,23 +224,23 @@ paths:
                           id: ab12c58d-a678-4ebf-a159-ae99e1807bd0
                           name: Toft stores
                           links:
-                            portal: 'https://app.codat.io/companies/ab12c58d-a678-4ebf-a159-ae99e1807bd0/summary'
+                            portal: "https://app.codat.io/companies/ab12c58d-a678-4ebf-a159-ae99e1807bd0/summary"
                         referenceSubsidiaryCompanies: []
                       - id: db94eddc-9212-4568-9b5c-3eab0e325913
                         name: Toft stores US
-                        redirect: 'https://link.codat.io/company/db94eddc-9212-4568-9b5c-3eab0e325913'
+                        redirect: "https://link.codat.io/company/db94eddc-9212-4568-9b5c-3eab0e325913"
                         dataConnections:
                           - id: 1e5c8c9e-27fd-4ba9-9a2a-d02ba65bc2fb
                             integrationId: cc750323-5a47-4f28-8d8e-30fbbf2ce137
                             integrationKey: akxx
                             sourceId: 9815b998-024d-4415-a40b-89903b2cad6f
                             platformName: Oracle NetSuite
-                            linkUrl: 'https://link-api.codat.io/companies/db94eddc-9212-4568-9b5c-3eab0e325913/connections/1e5c8c9e-27fd-4ba9-9a2a-d02ba65bc2fb/start'
+                            linkUrl: "https://link-api.codat.io/companies/db94eddc-9212-4568-9b5c-3eab0e325913/connections/1e5c8c9e-27fd-4ba9-9a2a-d02ba65bc2fb/start"
                             status: Linked
-                            lastSync: '2022-01-01T12:30:00.000Z'
-                            created: '2022-01-01T11:30:00Z'
+                            lastSync: "2022-01-01T12:30:00.000Z"
+                            created: "2022-01-01T11:30:00Z"
                             sourceType: Accounting
-                        created: '2022-11-10T10:45:18Z'
+                        created: "2022-11-10T10:45:18Z"
                         createdByUserName: Dan Tzabar
                         products:
                           - spend-insights
@@ -248,7 +248,7 @@ paths:
                           id: ab12c58d-a678-4ebf-a159-ae99e1807bd0
                           name: Toft stores
                           links:
-                            portal: 'https://app.codat.io/companies/ab12c58d-a678-4ebf-a159-ae99e1807bd0/summary'
+                            portal: "https://app.codat.io/companies/ab12c58d-a678-4ebf-a159-ae99e1807bd0/summary"
                         referenceSubsidiaryCompanies: []
                     pageNumber: 1
                     pageSize: 100
@@ -258,29 +258,29 @@ paths:
                         href: /companies?page=1&pageSize=100
                       self:
                         href: /companies
-        '400':
-          $ref: '#/components/responses/Malformed-Query'
-        '401':
-          $ref: '#/components/responses/Unauthorized'
-        '402':
-          $ref: '#/components/responses/Payment-Required'
-        '403':
-          $ref: '#/components/responses/Forbidden'
-        '404':
-          $ref: '#/components/responses/Not-Found'
-        '429':
-          $ref: '#/components/responses/Too-Many-Requests'
-        '500':
-          $ref: '#/components/responses/Internal-Server-Error'
-        '503':
-          $ref: '#/components/responses/Service-Unavailable'
+        "400":
+          $ref: "#/components/responses/Malformed-Query"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "402":
+          $ref: "#/components/responses/Payment-Required"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/Not-Found"
+        "429":
+          $ref: "#/components/responses/Too-Many-Requests"
+        "500":
+          $ref: "#/components/responses/Internal-Server-Error"
+        "503":
+          $ref: "#/components/responses/Service-Unavailable"
       operationId: list-companies
       description: "\uFEFFThe *List companies* endpoint returns a list of [companies](https://docs.codat.io/sync-for-payables-api#/schemas/Company) associated to your instances.\n\nA [company](https://docs.codat.io/sync-for-payables-api#/schemas/Company) represents a business sharing access to their data.\nEach company can have multiple [connections](https://docs.codat.io/sync-for-payables-api#/schemas/Connection) to different data sources, such as one connection to Xero for accounting data, two connections to Plaid for two bank accounts, and a connection to Zettle for POS data.\n\n## Filter by tags\n\nThe *List companies* endpoint supports the filtering of companies using [tags](https://docs.codat.io/using-the-api/managing-companies#add-metadata-to-a-company). It supports the following operators with [Codat’s query language](https://docs.codat.io/using-the-api/querying):\n\n- equals (`=`)\n- not equals (`!=`)\n- contains (`~`)\n\nFor example, you can use the querying to filter companies tagged with a specific foreign key, region, or owning team: \n- Foreign key: `uid = {yourCustomerId}`\n- Region: `region != uk`\n- Owning team and region: `region = uk && owningTeam = invoice-finance`"
       parameters:
-        - $ref: '#/components/parameters/page'
-        - $ref: '#/components/parameters/pageSize'
-        - $ref: '#/components/parameters/query'
-        - $ref: '#/components/parameters/orderBy'
+        - $ref: "#/components/parameters/page"
+        - $ref: "#/components/parameters/pageSize"
+        - $ref: "#/components/parameters/query"
+        - $ref: "#/components/parameters/orderBy"
         - name: tags
           in: query
           schema:
@@ -293,23 +293,23 @@ paths:
         - Companies
       operationId: create-company
       responses:
-        '200':
+        "200":
           description: OK
           content:
             application/json:
               x-speakeasy-usage-example: true
               schema:
-                $ref: '#/components/schemas/Company'
+                $ref: "#/components/schemas/Company"
               examples:
                 With no description:
                   value:
                     id: ab12c58d-a678-4ebf-a159-ae99e1807bd0
                     name: Technicalium
-                    description: ''
-                    platform: ''
-                    redirect: 'https://link.codat.io/company/ab12c58d-a678-4ebf-a159-ae99e1807bd0'
+                    description: ""
+                    platform: ""
+                    redirect: "https://link.codat.io/company/ab12c58d-a678-4ebf-a159-ae99e1807bd0"
                     dataConnections: []
-                    created: '2022-11-10T10:45:18.1950523Z'
+                    created: "2022-11-10T10:45:18.1950523Z"
                     createdByUserName: Dan Tzabar
                     products:
                       - spend-insights
@@ -318,11 +318,11 @@ paths:
                   value:
                     id: ab12c58d-a678-4ebf-a159-ae99e1807bd0
                     name: Technicalium
-                    description: 'Technology services, including web and app design and development'
-                    platform: ''
-                    redirect: 'https://link.codat.io/company/ab12c58d-a678-4ebf-a159-ae99e1807bd0'
+                    description: "Technology services, including web and app design and development"
+                    platform: ""
+                    redirect: "https://link.codat.io/company/ab12c58d-a678-4ebf-a159-ae99e1807bd0"
                     dataConnections: []
-                    created: '2022-11-10T10:45:18.1950523Z'
+                    created: "2022-11-10T10:45:18.1950523Z"
                     createdByUserName: Dan Tzabar
                     products:
                       - spend-insights
@@ -331,37 +331,37 @@ paths:
                   value:
                     id: ab12c58d-a678-4ebf-a159-ae99e1807bd0
                     name: Technicalium
-                    description: ''
-                    platform: ''
-                    redirect: 'https://link.codat.io/company/ab12c58d-a678-4ebf-a159-ae99e1807bd0'
+                    description: ""
+                    platform: ""
+                    redirect: "https://link.codat.io/company/ab12c58d-a678-4ebf-a159-ae99e1807bd0"
                     dataConnections: []
-                    created: '2022-11-10T10:45:18.1950523Z'
+                    created: "2022-11-10T10:45:18.1950523Z"
                     createdByUserName: Dan Tzabar
                     products:
                       - spend-insights
                     tags:
                       region: us
                     referenceSubsidiaryCompanies: []
-        '400':
-          $ref: '#/components/responses/BadRequest'
-        '401':
-          $ref: '#/components/responses/Unauthorized'
-        '402':
-          $ref: '#/components/responses/Payment-Required'
-        '403':
-          $ref: '#/components/responses/Forbidden'
-        '429':
-          $ref: '#/components/responses/Too-Many-Requests'
-        '500':
-          $ref: '#/components/responses/Internal-Server-Error'
-        '503':
-          $ref: '#/components/responses/Service-Unavailable'
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "402":
+          $ref: "#/components/responses/Payment-Required"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "429":
+          $ref: "#/components/responses/Too-Many-Requests"
+        "500":
+          $ref: "#/components/responses/Internal-Server-Error"
+        "503":
+          $ref: "#/components/responses/Service-Unavailable"
       description: "\uFEFFUse the *Create company* endpoint to create a new [company](https://docs.codat.io/sync-for-payables-api#/schemas/Company) that represents your customer in Codat. \n\nA [company](https://docs.codat.io/sync-for-payables-api#/schemas/Company) represents a business sharing access to their data.\nEach company can have multiple [connections](https://docs.codat.io/sync-for-payables-api#/schemas/Connection) to different data sources, such as one connection to Xero for accounting data, two connections to Plaid for two bank accounts, and a connection to Zettle for POS data.\n\nIf forbidden characters (see `name` pattern) are present in the request, a company will be created with the forbidden characters removed. For example, `Company (Codat[1])` with be created as `Company Codat1`."
       requestBody:
         content:
           application/json:
             schema:
-              $ref: '#/components/schemas/CompanyRequestBody'
+              $ref: "#/components/schemas/CompanyRequestBody"
             examples:
               With no description:
                 value:
@@ -369,43 +369,43 @@ paths:
               With a description:
                 value:
                   name: Technicalium
-                  description: 'Technology services, including web and app design and development'
-  '/companies/{companyId}':
+                  description: "Technology services, including web and app design and development"
+  "/companies/{companyId}":
     put:
       summary: Replace company
       description: "\uFEFFUse the *Replace company* endpoint to replace the existing name, description, and tags of the company. Calling the endpoint will replace existing values even if new values haven't been defined in the payload.\n\nA [company](https://docs.codat.io/sync-for-payables-api#/schemas/Company) represents a business sharing access to their data.\nEach company can have multiple [connections](https://docs.codat.io/sync-for-payables-api#/schemas/Connection) to different data sources, such as one connection to Xero for accounting data, two connections to Plaid for two bank accounts, and a connection to Zettle for POS data."
       operationId: replace-company
       x-speakeasy-name-override: replace
       parameters:
-        - $ref: '#/components/parameters/companyId'
+        - $ref: "#/components/parameters/companyId"
       tags:
         - Companies
       responses:
-        '200':
+        "200":
           description: OK
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/Company'
-        '401':
-          $ref: '#/components/responses/Unauthorized'
-        '402':
-          $ref: '#/components/responses/Payment-Required'
-        '403':
-          $ref: '#/components/responses/Forbidden'
-        '404':
-          $ref: '#/components/responses/Not-Found'
-        '429':
-          $ref: '#/components/responses/Too-Many-Requests'
-        '500':
-          $ref: '#/components/responses/Internal-Server-Error'
-        '503':
-          $ref: '#/components/responses/Service-Unavailable'
+                $ref: "#/components/schemas/Company"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "402":
+          $ref: "#/components/responses/Payment-Required"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/Not-Found"
+        "429":
+          $ref: "#/components/responses/Too-Many-Requests"
+        "500":
+          $ref: "#/components/responses/Internal-Server-Error"
+        "503":
+          $ref: "#/components/responses/Service-Unavailable"
       requestBody:
         content:
           application/json:
             schema:
-              $ref: '#/components/schemas/CompanyRequestBody'
+              $ref: "#/components/schemas/CompanyRequestBody"
             examples:
               Update name:
                 value:
@@ -419,35 +419,35 @@ paths:
       description: "\uFEFFUse the *Update company* endpoint to update the name, description, or tags of the company.\n\nThe *Update company* endpoint doesn't have any required fields. If any of the fields provided are `null` or not provided, they won't be included in the update.  \n\nA [company](https://docs.codat.io/sync-for-payables-api#/schemas/Company) represents a business sharing access to their data."
       operationId: update-company
       parameters:
-        - $ref: '#/components/parameters/companyId'
+        - $ref: "#/components/parameters/companyId"
       tags:
         - Companies
       responses:
-        '200':
+        "200":
           description: OK
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/Company'
-        '401':
-          $ref: '#/components/responses/Unauthorized'
-        '402':
-          $ref: '#/components/responses/Payment-Required'
-        '403':
-          $ref: '#/components/responses/Forbidden'
-        '404':
-          $ref: '#/components/responses/Not-Found'
-        '429':
-          $ref: '#/components/responses/Too-Many-Requests'
-        '500':
-          $ref: '#/components/responses/Internal-Server-Error'
-        '503':
-          $ref: '#/components/responses/Service-Unavailable'
+                $ref: "#/components/schemas/Company"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "402":
+          $ref: "#/components/responses/Payment-Required"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/Not-Found"
+        "429":
+          $ref: "#/components/responses/Too-Many-Requests"
+        "500":
+          $ref: "#/components/responses/Internal-Server-Error"
+        "503":
+          $ref: "#/components/responses/Service-Unavailable"
       requestBody:
         content:
           application/json:
             schema:
-              $ref: '#/components/schemas/CompanyUpdateRequest'
+              $ref: "#/components/schemas/CompanyUpdateRequest"
             examples:
               Update tags:
                 value:
@@ -460,52 +460,52 @@ paths:
       summary: Delete a company
       operationId: delete-company
       parameters:
-        - $ref: '#/components/parameters/companyId'
+        - $ref: "#/components/parameters/companyId"
       description: "\uFEFFThe *Delete company* endpoint permanently deletes a [company](https://docs.codat.io/sync-for-payables-api#/schemas/Company), its [connections](https://docs.codat.io/sync-for-payables-api#/schemas/Connection) and any cached data. This operation is irreversible.\n\nA [company](https://docs.codat.io/sync-for-payables-api#/schemas/Company) represents a business sharing access to their data.\nEach company can have multiple [connections](https://docs.codat.io/sync-for-payables-api#/schemas/Connection) to different data sources, such as one connection to Xero for accounting data, two connections to Plaid for two bank accounts, and a connection to Zettle for POS data.\n"
       tags:
         - Companies
       responses:
-        '204':
+        "204":
           description: No Content
-        '401':
-          $ref: '#/components/responses/Unauthorized'
-        '402':
-          $ref: '#/components/responses/Payment-Required'
-        '403':
-          $ref: '#/components/responses/Forbidden'
-        '404':
-          $ref: '#/components/responses/Not-Found'
-        '429':
-          $ref: '#/components/responses/Too-Many-Requests'
-        '500':
-          $ref: '#/components/responses/Internal-Server-Error'
-        '503':
-          $ref: '#/components/responses/Service-Unavailable'
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "402":
+          $ref: "#/components/responses/Payment-Required"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/Not-Found"
+        "429":
+          $ref: "#/components/responses/Too-Many-Requests"
+        "500":
+          $ref: "#/components/responses/Internal-Server-Error"
+        "503":
+          $ref: "#/components/responses/Service-Unavailable"
     get:
       summary: Get company
       operationId: get-company
       description: "\uFEFFThe *Get company* endpoint returns a single company for a given `companyId`.\n\nA [company](https://docs.codat.io/sync-for-payables-api#/schemas/Company) represents a business sharing access to their data.\nEach company can have multiple [connections](https://docs.codat.io/sync-for-payables-api#/schemas/Connection) to different data sources, such as one connection to Xero for accounting data, two connections to Plaid for two bank accounts, and a connection to Zettle for POS data.\n"
       parameters:
-        - $ref: '#/components/parameters/companyId'
+        - $ref: "#/components/parameters/companyId"
       tags:
         - Companies
       responses:
-        '200':
+        "200":
           description: OK
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/Company'
+                $ref: "#/components/schemas/Company"
               examples:
                 Simple company:
                   value:
                     id: ab12c58d-a678-4ebf-a159-ae99e1807bd0
                     name: Toft stores holdings
-                    description: ''
-                    platform: ''
-                    redirect: 'https://link.codat.io/company/ab12c58d-a678-4ebf-a159-ae99e1807bd0'
+                    description: ""
+                    platform: ""
+                    redirect: "https://link.codat.io/company/ab12c58d-a678-4ebf-a159-ae99e1807bd0"
                     dataConnections: []
-                    created: '2022-11-10T10:45:18Z'
+                    created: "2022-11-10T10:45:18Z"
                     createdByUserName: Dan Tzabar
                     products:
                       - spend-insights
@@ -517,11 +517,11 @@ paths:
                   value:
                     id: ab12c58d-a678-4ebf-a159-ae99e1807bd0
                     name: Toft stores
-                    description: ''
-                    platform: ''
-                    redirect: 'https://link.codat.io/company/ab12c58d-a678-4ebf-a159-ae99e1807bd0'
+                    description: ""
+                    platform: ""
+                    redirect: "https://link.codat.io/company/ab12c58d-a678-4ebf-a159-ae99e1807bd0"
                     dataConnections: []
-                    created: '2022-11-10T10:45:18Z'
+                    created: "2022-11-10T10:45:18Z"
                     createdByUserName: Dan Tzabar
                     products:
                       - spend-insights
@@ -532,30 +532,30 @@ paths:
                       - id: c8d3af58-7011-47ce-b3f2-89faf300ef6d
                         name: Toft stores UK
                         links:
-                          portal: 'https://app.codat.io/companies/c8d3af58-7011-47ce-b3f2-89faf300ef6d/summary'
+                          portal: "https://app.codat.io/companies/c8d3af58-7011-47ce-b3f2-89faf300ef6d/summary"
                       - id: db94eddc-9212-4568-9b5c-3eab0e325913
                         name: Toft stores US
                         links:
-                          portal: 'https://app.codat.io/companies/db94eddc-9212-4568-9b5c-3eab0e325913/summary'
+                          portal: "https://app.codat.io/companies/db94eddc-9212-4568-9b5c-3eab0e325913/summary"
                 Subsidiary multi-entity company:
                   value:
                     id: c8d3af58-7011-47ce-b3f2-89faf300ef6d
                     name: Toft stores UK
-                    description: ''
-                    platform: ''
-                    redirect: 'https://link.codat.io/company/c8d3af58-7011-47ce-b3f2-89faf300ef6d'
+                    description: ""
+                    platform: ""
+                    redirect: "https://link.codat.io/company/c8d3af58-7011-47ce-b3f2-89faf300ef6d"
                     dataConnections:
                       - id: d5ab61b7-1ad0-46fd-9f9f-b6761047941e
                         integrationId: cc750323-5a47-4f28-8d8e-30fbbf2ce137
                         integrationKey: akxx
                         sourceId: 9815b998-024d-4415-a40b-89903b2cad6f
                         platformName: Oracle NetSuite
-                        linkUrl: 'https://link-api.codat.io/companies/c8d3af58-7011-47ce-b3f2-89faf300ef6d/connections/d5ab61b7-1ad0-46fd-9f9f-b6761047941e/start'
+                        linkUrl: "https://link-api.codat.io/companies/c8d3af58-7011-47ce-b3f2-89faf300ef6d/connections/d5ab61b7-1ad0-46fd-9f9f-b6761047941e/start"
                         status: Linked
-                        lastSync: '2022-01-01T12:30:00.000Z'
-                        created: '2022-01-01T11:30:00Z'
+                        lastSync: "2022-01-01T12:30:00.000Z"
+                        created: "2022-01-01T11:30:00Z"
                         sourceType: Accounting
-                    created: '2022-11-10T10:45:18Z'
+                    created: "2022-11-10T10:45:18Z"
                     createdByUserName: Dan Tzabar
                     products:
                       - spend-insights
@@ -566,23 +566,23 @@ paths:
                       id: ab12c58d-a678-4ebf-a159-ae99e1807bd0
                       name: Toft stores
                       links:
-                        portal: 'https://app.codat.io/companies/ab12c58d-a678-4ebf-a159-ae99e1807bd0/summary'
+                        portal: "https://app.codat.io/companies/ab12c58d-a678-4ebf-a159-ae99e1807bd0/summary"
                     referenceSubsidiaryCompanies: []
-        '401':
-          $ref: '#/components/responses/Unauthorized'
-        '402':
-          $ref: '#/components/responses/Payment-Required'
-        '403':
-          $ref: '#/components/responses/Forbidden'
-        '404':
-          $ref: '#/components/responses/Not-Found'
-        '429':
-          $ref: '#/components/responses/Too-Many-Requests'
-        '500':
-          $ref: '#/components/responses/Internal-Server-Error'
-        '503':
-          $ref: '#/components/responses/Service-Unavailable'
-  '/companies/{companyId}/connections':
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "402":
+          $ref: "#/components/responses/Payment-Required"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/Not-Found"
+        "429":
+          $ref: "#/components/responses/Too-Many-Requests"
+        "500":
+          $ref: "#/components/responses/Internal-Server-Error"
+        "503":
+          $ref: "#/components/responses/Service-Unavailable"
+  "/companies/{companyId}/connections":
     get:
       summary: List connections
       description: "\uFEFFList the connections for a company."
@@ -590,18 +590,18 @@ paths:
       tags:
         - Connections
       parameters:
-        - $ref: '#/components/parameters/companyId'
-        - $ref: '#/components/parameters/page'
-        - $ref: '#/components/parameters/pageSize'
-        - $ref: '#/components/parameters/query'
-        - $ref: '#/components/parameters/orderBy'
+        - $ref: "#/components/parameters/companyId"
+        - $ref: "#/components/parameters/page"
+        - $ref: "#/components/parameters/pageSize"
+        - $ref: "#/components/parameters/query"
+        - $ref: "#/components/parameters/orderBy"
       responses:
-        '200':
+        "200":
           description: OK
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/Connections'
+                $ref: "#/components/schemas/Connections"
               examples:
                 Connections:
                   value:
@@ -611,10 +611,10 @@ paths:
                         integrationKey: dfxm
                         sourceId: bdd831ce-eebd-4896-89a7-20e5ee8989ee
                         platformName: Basiq
-                        linkUrl: 'https://link-api.codat.io/companies/86bd88cb-44ab-4dfb-b32f-87b19b14287f/connections/ee2eb431-c0fa-4dc9-93fa-d29781c12bcd/start'
+                        linkUrl: "https://link-api.codat.io/companies/86bd88cb-44ab-4dfb-b32f-87b19b14287f/connections/ee2eb431-c0fa-4dc9-93fa-d29781c12bcd/start"
                         status: Linked
-                        lastSync: '2022-10-27T10:22:43.6464237Z'
-                        created: '2022-10-27T09:53:29Z'
+                        lastSync: "2022-10-27T10:22:43.6464237Z"
+                        created: "2022-10-27T09:53:29Z"
                         sourceType: Banking
                     pageNumber: 0
                     pageSize: 0
@@ -628,27 +628,27 @@ paths:
                         href: string
                       previous:
                         href: string
-        '400':
-          $ref: '#/components/responses/Malformed-Query'
-        '401':
-          $ref: '#/components/responses/Unauthorized'
-        '402':
-          $ref: '#/components/responses/Payment-Required'
-        '403':
-          $ref: '#/components/responses/Forbidden'
-        '404':
-          $ref: '#/components/responses/Not-Found'
-        '429':
-          $ref: '#/components/responses/Too-Many-Requests'
-        '500':
-          $ref: '#/components/responses/Internal-Server-Error'
-        '503':
-          $ref: '#/components/responses/Service-Unavailable'
+        "400":
+          $ref: "#/components/responses/Malformed-Query"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "402":
+          $ref: "#/components/responses/Payment-Required"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/Not-Found"
+        "429":
+          $ref: "#/components/responses/Too-Many-Requests"
+        "500":
+          $ref: "#/components/responses/Internal-Server-Error"
+        "503":
+          $ref: "#/components/responses/Service-Unavailable"
     post:
       summary: Create connection
       description: "\uFEFFCreates a connection for the company by providing a valid `platformKey`. \n\nUse the [List Integrations](https://docs.codat.io/platform-api#/operations/list-integrations) endpoint to access valid platform keys. "
       parameters:
-        - $ref: '#/components/parameters/companyId'
+        - $ref: "#/components/parameters/companyId"
       tags:
         - Connections
       operationId: create-connection
@@ -662,16 +662,16 @@ paths:
                   type: string
                   minLength: 4
                   maxLength: 4
-                  pattern: '[a-z]{4}'
+                  pattern: "[a-z]{4}"
                   example: gbol
-                  description: 'A unique 4-letter key to represent a platform in each integration. View [accounting](https://docs.codat.io/integrations/accounting/overview#platform-keys), [banking](https://docs.codat.io/integrations/banking/overview#platform-keys), and [commerce](https://docs.codat.io/integrations/commerce/overview#platform-keys) platform keys.'
+                  description: "A unique 4-letter key to represent a platform in each integration. View [accounting](https://docs.codat.io/integrations/accounting/overview#platform-keys), [banking](https://docs.codat.io/integrations/banking/overview#platform-keys), and [commerce](https://docs.codat.io/integrations/commerce/overview#platform-keys) platform keys."
       responses:
-        '200':
+        "200":
           description: OK
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/Connection'
+                $ref: "#/components/schemas/Connection"
               examples:
                 Connection:
                   value:
@@ -680,26 +680,26 @@ paths:
                     integrationKey: dfxm
                     sourceId: bdd831ce-eebd-4896-89a7-20e5ee8989ee
                     platformName: Basiq
-                    linkUrl: 'https://link-api.codat.io/companies/86bd88cb-44ab-4dfb-b32f-87b19b14287f/connections/ee2eb431-c0fa-4dc9-93fa-d29781c12bcd/start'
+                    linkUrl: "https://link-api.codat.io/companies/86bd88cb-44ab-4dfb-b32f-87b19b14287f/connections/ee2eb431-c0fa-4dc9-93fa-d29781c12bcd/start"
                     status: Linked
-                    lastSync: '2022-10-27T10:22:43.6464237Z'
-                    created: '2022-10-27T09:53:29Z'
+                    lastSync: "2022-10-27T10:22:43.6464237Z"
+                    created: "2022-10-27T09:53:29Z"
                     sourceType: Banking
-        '401':
-          $ref: '#/components/responses/Unauthorized'
-        '402':
-          $ref: '#/components/responses/Payment-Required'
-        '403':
-          $ref: '#/components/responses/Forbidden'
-        '404':
-          $ref: '#/components/responses/Not-Found'
-        '429':
-          $ref: '#/components/responses/Too-Many-Requests'
-        '500':
-          $ref: '#/components/responses/Internal-Server-Error'
-        '503':
-          $ref: '#/components/responses/Service-Unavailable'
-  '/companies/{companyId}/connections/{connectionId}':
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "402":
+          $ref: "#/components/responses/Payment-Required"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/Not-Found"
+        "429":
+          $ref: "#/components/responses/Too-Many-Requests"
+        "500":
+          $ref: "#/components/responses/Internal-Server-Error"
+        "503":
+          $ref: "#/components/responses/Service-Unavailable"
+  "/companies/{companyId}/connections/{connectionId}":
     get:
       summary: Get connection
       operationId: get-connection
@@ -707,15 +707,15 @@ paths:
       tags:
         - Connections
       parameters:
-        - $ref: '#/components/parameters/companyId'
-        - $ref: '#/components/parameters/connectionId'
+        - $ref: "#/components/parameters/companyId"
+        - $ref: "#/components/parameters/connectionId"
       responses:
-        '200':
+        "200":
           description: OK
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/Connection'
+                $ref: "#/components/schemas/Connection"
               examples:
                 Connection:
                   value:
@@ -724,51 +724,51 @@ paths:
                     integrationKey: dfxm
                     sourceId: bdd831ce-eebd-4896-89a7-20e5ee8989ee
                     platformName: Basiq
-                    linkUrl: 'https://link-api.codat.io/companies/86bd88cb-44ab-4dfb-b32f-87b19b14287f/connections/ee2eb431-c0fa-4dc9-93fa-d29781c12bcd/start'
+                    linkUrl: "https://link-api.codat.io/companies/86bd88cb-44ab-4dfb-b32f-87b19b14287f/connections/ee2eb431-c0fa-4dc9-93fa-d29781c12bcd/start"
                     status: Linked
-                    lastSync: '2022-10-27T10:22:43.6464237Z'
-                    created: '2022-10-27T09:53:29Z'
+                    lastSync: "2022-10-27T10:22:43.6464237Z"
+                    created: "2022-10-27T09:53:29Z"
                     sourceType: Banking
-        '401':
-          $ref: '#/components/responses/Unauthorized'
-        '402':
-          $ref: '#/components/responses/Payment-Required'
-        '403':
-          $ref: '#/components/responses/Forbidden'
-        '404':
-          $ref: '#/components/responses/Not-Found'
-        '429':
-          $ref: '#/components/responses/Too-Many-Requests'
-        '500':
-          $ref: '#/components/responses/Internal-Server-Error'
-        '503':
-          $ref: '#/components/responses/Service-Unavailable'
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "402":
+          $ref: "#/components/responses/Payment-Required"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/Not-Found"
+        "429":
+          $ref: "#/components/responses/Too-Many-Requests"
+        "500":
+          $ref: "#/components/responses/Internal-Server-Error"
+        "503":
+          $ref: "#/components/responses/Service-Unavailable"
     delete:
       summary: Delete connection
       operationId: delete-connection
       description: "\uFEFFRevoke and remove a connection from a company.\nThis operation is not reversible. The end user would need to reauthorize a new data connection if you wish to view new data for this company."
       parameters:
-        - $ref: '#/components/parameters/companyId'
-        - $ref: '#/components/parameters/connectionId'
+        - $ref: "#/components/parameters/companyId"
+        - $ref: "#/components/parameters/connectionId"
       tags:
         - Connections
       responses:
-        '200':
+        "200":
           description: OK
-        '401':
-          $ref: '#/components/responses/Unauthorized'
-        '402':
-          $ref: '#/components/responses/Payment-Required'
-        '403':
-          $ref: '#/components/responses/Forbidden'
-        '404':
-          $ref: '#/components/responses/Not-Found'
-        '429':
-          $ref: '#/components/responses/Too-Many-Requests'
-        '500':
-          $ref: '#/components/responses/Internal-Server-Error'
-        '503':
-          $ref: '#/components/responses/Service-Unavailable'
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "402":
+          $ref: "#/components/responses/Payment-Required"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/Not-Found"
+        "429":
+          $ref: "#/components/responses/Too-Many-Requests"
+        "500":
+          $ref: "#/components/responses/Internal-Server-Error"
+        "503":
+          $ref: "#/components/responses/Service-Unavailable"
     patch:
       summary: Unlink connection
       description: "\uFEFFThis allows you to deauthorize a connection, without deleting it from Codat. This means you can still view any data that has previously been pulled into Codat, and also lets you re-authorize in future if your customer wishes to resume sharing their data."
@@ -777,29 +777,29 @@ paths:
       tags:
         - Connections
       parameters:
-        - $ref: '#/components/parameters/companyId'
-        - $ref: '#/components/parameters/connectionId'
+        - $ref: "#/components/parameters/companyId"
+        - $ref: "#/components/parameters/connectionId"
       responses:
-        '200':
+        "200":
           description: OK
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/Connection'
-        '401':
-          $ref: '#/components/responses/Unauthorized'
-        '402':
-          $ref: '#/components/responses/Payment-Required'
-        '403':
-          $ref: '#/components/responses/Forbidden'
-        '404':
-          $ref: '#/components/responses/Not-Found'
-        '429':
-          $ref: '#/components/responses/Too-Many-Requests'
-        '500':
-          $ref: '#/components/responses/Internal-Server-Error'
-        '503':
-          $ref: '#/components/responses/Service-Unavailable'
+                $ref: "#/components/schemas/Connection"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "402":
+          $ref: "#/components/responses/Payment-Required"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/Not-Found"
+        "429":
+          $ref: "#/components/responses/Too-Many-Requests"
+        "500":
+          $ref: "#/components/responses/Internal-Server-Error"
+        "503":
+          $ref: "#/components/responses/Service-Unavailable"
       requestBody:
         content:
           application/json:
@@ -809,7 +809,7 @@ paths:
               type: object
               properties:
                 status:
-                  $ref: '#/components/schemas/Connection/definitions/dataConnectionStatus'
+                  $ref: "#/components/schemas/Connection/definitions/dataConnectionStatus"
                   description: The current authorization status of the data connection.
                   nullable: true
               additionalProperties: false
@@ -817,11 +817,11 @@ paths:
               Example:
                 value:
                   status: Unlinked
-        description: ''
-  '/companies/{companyId}/connections/{connectionId}/payables/info':
+        description: ""
+  "/companies/{companyId}/connections/{connectionId}/payables/info":
     parameters:
-      - $ref: '#/components/parameters/companyId'
-      - $ref: '#/components/parameters/connectionId'
+      - $ref: "#/components/parameters/companyId"
+      - $ref: "#/components/parameters/connectionId"
     get:
       summary: Get company information
       description: |+
@@ -831,37 +831,37 @@ paths:
       tags:
         - Company information
       responses:
-        '200':
+        "200":
           description: Success
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/CompanyInformation'
+                $ref: "#/components/schemas/CompanyInformation"
               examples:
                 Company information:
                   value:
                     companyName: Bank of Dave
                     baseCurrency: GBP
-        '400':
-          $ref: '#/components/responses/BadRequest'
-        '401':
-          $ref: '#/components/responses/Unauthorized'
-        '402':
-          $ref: '#/components/responses/Payment-Required'
-        '403':
-          $ref: '#/components/responses/Forbidden'
-        '404':
-          $ref: '#/components/responses/Not-Found'
-        '429':
-          $ref: '#/components/responses/Too-Many-Requests'
-        '500':
-          $ref: '#/components/responses/Internal-Server-Error'
-        '503':
-          $ref: '#/components/responses/Service-Unavailable'
-  '/companies/{companyId}/connections/{connectionId}/payables/mappingOptions/bills':
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "402":
+          $ref: "#/components/responses/Payment-Required"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/Not-Found"
+        "429":
+          $ref: "#/components/responses/Too-Many-Requests"
+        "500":
+          $ref: "#/components/responses/Internal-Server-Error"
+        "503":
+          $ref: "#/components/responses/Service-Unavailable"
+  "/companies/{companyId}/connections/{connectionId}/payables/mappingOptions/bills":
     parameters:
-      - $ref: '#/components/parameters/companyId'
-      - $ref: '#/components/parameters/connectionId'
+      - $ref: "#/components/parameters/companyId"
+      - $ref: "#/components/parameters/connectionId"
     get:
       summary: Get bill mapping options
       description: "\uFEFFUse the *Get mapping options - Bills* endpoint to return a list of available mapping options for a given company's connection ID.\n\nBy default, this endpoint returns a list of active accounts and tax rates. You can use [querying](https://docs.codat.io/using-the-api/querying) to change that.\n\nMapping options are a set of accounts and tax rates used to configure the SMB's payables integration."
@@ -870,15 +870,15 @@ paths:
       tags:
         - Bills
       parameters:
-        - $ref: '#/components/parameters/continuationToken'
-        - $ref: '#/components/parameters/statusQuery'
+        - $ref: "#/components/parameters/continuationToken"
+        - $ref: "#/components/parameters/statusQuery"
       responses:
-        '200':
+        "200":
           description: Success
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/BillMappingOptions'
+                $ref: "#/components/schemas/BillMappingOptions"
               examples:
                 Mapping options:
                   value:
@@ -900,26 +900,26 @@ paths:
                         sourceModifiedDate: 2022-10-23T00:00:00.000Z
                     pagination:
                       continuationToken: eyJwYWdlIjoyLCJwYWdlU2l6ZSI6MTAwLCJwYWdlQ291bnQiOjExfQ==
-        '400':
-          $ref: '#/components/responses/BadRequest'
-        '401':
-          $ref: '#/components/responses/Unauthorized'
-        '402':
-          $ref: '#/components/responses/Payment-Required'
-        '403':
-          $ref: '#/components/responses/Forbidden'
-        '404':
-          $ref: '#/components/responses/Not-Found'
-        '429':
-          $ref: '#/components/responses/Too-Many-Requests'
-        '500':
-          $ref: '#/components/responses/Internal-Server-Error'
-        '503':
-          $ref: '#/components/responses/Service-Unavailable'
-  '/companies/{companyId}/connections/{connectionId}/payables/mappingOptions/payments':
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "402":
+          $ref: "#/components/responses/Payment-Required"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/Not-Found"
+        "429":
+          $ref: "#/components/responses/Too-Many-Requests"
+        "500":
+          $ref: "#/components/responses/Internal-Server-Error"
+        "503":
+          $ref: "#/components/responses/Service-Unavailable"
+  "/companies/{companyId}/connections/{connectionId}/payables/mappingOptions/payments":
     parameters:
-      - $ref: '#/components/parameters/companyId'
-      - $ref: '#/components/parameters/connectionId'
+      - $ref: "#/components/parameters/companyId"
+      - $ref: "#/components/parameters/connectionId"
     get:
       summary: Get payment mapping options
       description: "Use the *Get mapping options - Payments* endpoint to return a list of available mapping options for a given company's connection ID.\r\n\r\nBy default, this endpoint returns a list of active bank accounts. You can use [querying](https://docs.codat.io/using-the-api/querying) to change that.\r\n\r\nMapping options are a set of bank accounts used to configure the SMB's payables integration."
@@ -928,50 +928,50 @@ paths:
       tags:
         - Bill payments
       parameters:
-        - $ref: '#/components/parameters/continuationToken'
-        - $ref: '#/components/parameters/statusQuery'
+        - $ref: "#/components/parameters/continuationToken"
+        - $ref: "#/components/parameters/statusQuery"
       responses:
-        '200':
+        "200":
           description: Success
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/PaymentMappingOptions'
+                $ref: "#/components/schemas/PaymentMappingOptions"
               examples:
                 Mapping options:
                   value:
                     bankAccounts:
                       - id: 3d5a8e00-d108-4045-8823-7f342676cffa
                         name: Bank of Dave current account
-                        accountNumber: '12345678'
+                        accountNumber: "12345678"
                         currency: GBP
-                        nominalCode: '1234567'
-                        sortCode: '123456'
+                        nominalCode: "1234567"
+                        sortCode: "123456"
                         status: Active
                         accountType: Debit
                         sourceModifiedDate: 2022-10-23T00:00:00.000Z
                     pagination:
                       continuationToken: eyJwYWdlIjoyLCJwYWdlU2l6ZSI6MTAwLCJwYWdlQ291bnQiOjExfQ==
-        '400':
-          $ref: '#/components/responses/BadRequest'
-        '401':
-          $ref: '#/components/responses/Unauthorized'
-        '402':
-          $ref: '#/components/responses/Payment-Required'
-        '403':
-          $ref: '#/components/responses/Forbidden'
-        '404':
-          $ref: '#/components/responses/Not-Found'
-        '429':
-          $ref: '#/components/responses/Too-Many-Requests'
-        '500':
-          $ref: '#/components/responses/Internal-Server-Error'
-        '503':
-          $ref: '#/components/responses/Service-Unavailable'
-  '/companies/{companyId}/connections/{connectionId}/payables/bills':
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "402":
+          $ref: "#/components/responses/Payment-Required"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/Not-Found"
+        "429":
+          $ref: "#/components/responses/Too-Many-Requests"
+        "500":
+          $ref: "#/components/responses/Internal-Server-Error"
+        "503":
+          $ref: "#/components/responses/Service-Unavailable"
+  "/companies/{companyId}/connections/{connectionId}/payables/bills":
     parameters:
-      - $ref: '#/components/parameters/companyId'
-      - $ref: '#/components/parameters/connectionId'
+      - $ref: "#/components/parameters/companyId"
+      - $ref: "#/components/parameters/connectionId"
     get:
       summary: List bills
       description: |-
@@ -984,7 +984,7 @@ paths:
       tags:
         - Bills
       parameters:
-        - $ref: '#/components/parameters/continuationToken'
+        - $ref: "#/components/parameters/continuationToken"
         - name: query
           in: query
           required: false
@@ -996,53 +996,53 @@ paths:
             Status (partially paid):
               value: status=PartiallyPaid
             Source modified date:
-              value: 'sourceModifiedDate>2023-12-15T00:00:00.000Z'
+              value: "sourceModifiedDate>2023-12-15T00:00:00.000Z"
             Status (open) & source modified date:
-              value: 'sourceModifiedDate>2023-12-15T00:00:00.000Z&&status=Open'
+              value: "sourceModifiedDate>2023-12-15T00:00:00.000Z&&status=Open"
             Status (partially paid) & source modified date:
-              value: 'sourceModifiedDate>2023-12-15T00:00:00.000Z&&status=PartiallyPaid'
-          description: 'Codat query string allows you to filter by `status` and `sourceModifiedDate`. Learn more about Codat''s query string [here](https://docs.codat.io/using-the-api/querying). Platfrom specfic statuses: Xero supports  Open | PartiallyPaid | Paid | Void | Draft. Qbo supports Open | PartiallyPaid | Paid. FreeAgent supports Open | PartiallyPaid | Paid.'
+              value: "sourceModifiedDate>2023-12-15T00:00:00.000Z&&status=PartiallyPaid"
+          description: "Codat query string allows you to filter by `status` and `sourceModifiedDate`. Learn more about Codat's query string [here](https://docs.codat.io/using-the-api/querying). Platfrom specfic statuses: Xero supports  Open | PartiallyPaid | Paid | Void | Draft. Qbo supports Open | PartiallyPaid | Paid. FreeAgent supports Open | PartiallyPaid | Paid."
       responses:
-        '200':
+        "200":
           description: Success
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/Bill/definitions/bills'
+                $ref: "#/components/schemas/Bill/definitions/bills"
               examples:
                 Bills:
                   value:
                     results:
-                      - id: '18'
-                        reference: '12'
+                      - id: "18"
+                        reference: "12"
                         supplierRef:
-                          id: '4'
+                          id: "4"
                           supplierName: BILLy elliot
-                        issueDate: '2019-05-13T00:00:00'
-                        dueDate: '2019-05-13T00:00:00'
+                        issueDate: "2019-05-13T00:00:00"
+                        dueDate: "2019-05-13T00:00:00"
                         currency: GBP
-                        currencyRate: '1,'
+                        currencyRate: "1,"
                         lineItems:
                           - description: Dance shoes
                             unitAmount: 5
                             quantity: 1
                             taxAmount: 0
                             accountRef:
-                              id: '16'
+                              id: "16"
                             taxRateRef:
                               id: NON
                             totalAmount: 5
                         status: Open
                         totalAmount: 5
                         amountDue: 0
-                        sourceModifiedDate: '2022-05-26T10:34:10Z'
-                      - id: '22'
-                        reference: '12'
+                        sourceModifiedDate: "2022-05-26T10:34:10Z"
+                      - id: "22"
+                        reference: "12"
                         supplierRef:
-                          id: '4'
+                          id: "4"
                           supplierName: BILLy elliot
-                        issueDate: '2019-05-13T00:00:00'
-                        dueDate: '2019-05-13T00:00:00'
+                        issueDate: "2019-05-13T00:00:00"
+                        dueDate: "2019-05-13T00:00:00"
                         currency: GBP
                         currencyRate: 1
                         lineItems:
@@ -1051,34 +1051,34 @@ paths:
                             quantity: 1
                             taxAmount: 0
                             accountRef:
-                              id: '16'
+                              id: "16"
                             taxRateRef:
                               id: NON
                             totalAmount: 5
                         status: Paid
                         totalAmount: 5
                         amountDue: 0
-                        sourceModifiedDate: '2022-05-26T10:34:10Z'
+                        sourceModifiedDate: "2022-05-26T10:34:10Z"
                     pagination:
                       continuationToken: eyJwYWdlIjoyLCJwYWdlU2l6ZSI6MTAwLCJwYWdlQ291bnQiOjExfQ==
-        '400':
-          $ref: '#/components/responses/Malformed-Query'
-        '401':
-          $ref: '#/components/responses/Unauthorized'
-        '402':
-          $ref: '#/components/responses/Payment-Required'
-        '403':
-          $ref: '#/components/responses/Forbidden'
-        '404':
-          $ref: '#/components/responses/Not-Found'
-        '409':
-          $ref: '#/components/responses/Conflict'
-        '429':
-          $ref: '#/components/responses/Too-Many-Requests'
-        '500':
-          $ref: '#/components/responses/Internal-Server-Error'
-        '503':
-          $ref: '#/components/responses/Service-Unavailable'
+        "400":
+          $ref: "#/components/responses/Malformed-Query"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "402":
+          $ref: "#/components/responses/Payment-Required"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/Not-Found"
+        "409":
+          $ref: "#/components/responses/Conflict"
+        "429":
+          $ref: "#/components/responses/Too-Many-Requests"
+        "500":
+          $ref: "#/components/responses/Internal-Server-Error"
+        "503":
+          $ref: "#/components/responses/Service-Unavailable"
     post:
       summary: Create bill
       description: |-
@@ -1098,7 +1098,7 @@ paths:
         content:
           application/json:
             schema:
-              $ref: '#/components/schemas/Bill/definitions/billPrototype'
+              $ref: "#/components/schemas/Bill/definitions/billPrototype"
             examples:
               Create bill:
                 value:
@@ -1106,8 +1106,8 @@ paths:
                   supplierRef:
                     id: 1262c350-fe0f-40ec-aeff-41c95b4a45af
                     supplierName: DIISR - Small Business Services
-                  issueDate: '2023-04-23T00:00:00'
-                  dueDate: '2023-04-23T00:00:00'
+                  issueDate: "2023-04-23T00:00:00"
+                  dueDate: "2023-04-23T00:00:00"
                   currency: GBP
                   currencyRate: 1
                   lineItems:
@@ -1143,12 +1143,12 @@ paths:
                           dataType: trackingCategories
                   status: Open
       responses:
-        '201':
+        "201":
           description: Created
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/Bill'
+                $ref: "#/components/schemas/Bill"
               examples:
                 Created bill:
                   value:
@@ -1157,8 +1157,8 @@ paths:
                     supplierRef:
                       id: 1262c350-fe0f-40ec-aeff-41c95b4a45af
                       supplierName: DIISR - Small Business Services
-                    issueDate: '2023-04-23T00:00:00'
-                    dueDate: '2023-04-23T00:00:00'
+                    issueDate: "2023-04-23T00:00:00"
+                    dueDate: "2023-04-23T00:00:00"
                     currency: GBP
                     lineItems:
                       - description: Half day training - Microsoft Office
@@ -1194,29 +1194,29 @@ paths:
                     status: Open
                     totalAmount: 7267.2
                     amountDue: 7267.2
-        '400':
-          $ref: '#/components/responses/BadRequest'
-        '401':
-          $ref: '#/components/responses/Unauthorized'
-        '402':
-          $ref: '#/components/responses/Payment-Required'
-        '403':
-          $ref: '#/components/responses/Forbidden'
-        '404':
-          $ref: '#/components/responses/Not-Found'
-        '409':
-          $ref: '#/components/responses/Idempotency-Conflict'
-        '429':
-          $ref: '#/components/responses/Too-Many-Requests'
-        '500':
-          $ref: '#/components/responses/Internal-Server-Error'
-        '503':
-          $ref: '#/components/responses/Service-Unavailable'
-  '/companies/{companyId}/connections/{connectionId}/payables/bills/{billId}/attachments':
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "402":
+          $ref: "#/components/responses/Payment-Required"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/Not-Found"
+        "409":
+          $ref: "#/components/responses/Idempotency-Conflict"
+        "429":
+          $ref: "#/components/responses/Too-Many-Requests"
+        "500":
+          $ref: "#/components/responses/Internal-Server-Error"
+        "503":
+          $ref: "#/components/responses/Service-Unavailable"
+  "/companies/{companyId}/connections/{connectionId}/payables/bills/{billId}/attachments":
     parameters:
-      - $ref: '#/components/parameters/companyId'
-      - $ref: '#/components/parameters/connectionId'
-      - $ref: '#/components/parameters/billId'
+      - $ref: "#/components/parameters/companyId"
+      - $ref: "#/components/parameters/connectionId"
+      - $ref: "#/components/parameters/billId"
     post:
       summary: Upload bill attachment
       description: "The *Upload bill attachment* endpoint uploads an attachment and assigns it against a specific `billId`.\r\n\r\n[Bills](https://docs.codat.io/sync-for-payables-api#/schemas/Bill) are invoices that represent the SMB's financial obligations to their supplier for a purchase of goods or services."
@@ -1227,40 +1227,40 @@ paths:
         content:
           multipart/form-data:
             schema:
-              $ref: '#/components/schemas/AttachmentUpload'
+              $ref: "#/components/schemas/AttachmentUpload"
       responses:
-        '201':
+        "201":
           description: Created
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/Attachment'
+                $ref: "#/components/schemas/Attachment"
               examples:
                 Attachment metadata:
                   value:
                     id: 422f093f-e556-4bf3-91c0-93af70c3e850
                     name: receipt.png
                     contentType: image/png
-                    dateCreated: '2022-10-23T00:00:00.000Z'
+                    dateCreated: "2022-10-23T00:00:00.000Z"
                     fileSize: 100
                     includeWhenSent: true
-                    sourceModifiedDate: '2022-05-26T10:34:10Z'
-        '400':
-          $ref: '#/components/responses/BadRequest'
-        '401':
-          $ref: '#/components/responses/Unauthorized'
-        '402':
-          $ref: '#/components/responses/Payment-Required'
-        '403':
-          $ref: '#/components/responses/Forbidden'
-        '404':
-          $ref: '#/components/responses/Not-Found'
-        '429':
-          $ref: '#/components/responses/Too-Many-Requests'
-        '500':
-          $ref: '#/components/responses/Internal-Server-Error'
-        '503':
-          $ref: '#/components/responses/Service-Unavailable'
+                    sourceModifiedDate: "2022-05-26T10:34:10Z"
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "402":
+          $ref: "#/components/responses/Payment-Required"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/Not-Found"
+        "429":
+          $ref: "#/components/responses/Too-Many-Requests"
+        "500":
+          $ref: "#/components/responses/Internal-Server-Error"
+        "503":
+          $ref: "#/components/responses/Service-Unavailable"
     get:
       summary: List bill attachments
       description: "The *List bill attachments* endpoint returns a list of attachments available to download for a given `billId`.\r\n\r\n[Bills](https://docs.codat.io/sync-for-payables-api#/schemas/Bill) are invoices that represent the SMB's financial obligations to their supplier for a purchase of goods or services."
@@ -1268,51 +1268,51 @@ paths:
       tags:
         - Bills
       responses:
-        '200':
+        "200":
           description: Success
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/Attachment/definitions/attachments'
+                $ref: "#/components/schemas/Attachment/definitions/attachments"
               examples:
                 Attachments:
                   value:
                     - id: 422f093f-e556-4bf3-91c0-93af70c3e850
                       name: receipt.png
                       contentType: image/png
-                      dateCreated: '2022-10-23T00:00:00.000Z'
+                      dateCreated: "2022-10-23T00:00:00.000Z"
                       fileSize: 100
                       includeWhenSent: true
-                      sourceModifiedDate: '2022-05-26T10:34:10Z'
+                      sourceModifiedDate: "2022-05-26T10:34:10Z"
                     - id: 20cfd269-2f0f-44ef-a28c-7b5f725cf1aa
                       name: another_receipt.png
                       contentType: image/png
-                      dateCreated: '2022-10-24T00:00:00.000Z'
+                      dateCreated: "2022-10-24T00:00:00.000Z"
                       fileSize: 98
                       includeWhenSent: true
-                      sourceModifiedDate: '2022-05-27T12:38:10Z'
-        '401':
-          $ref: '#/components/responses/Unauthorized'
-        '402':
-          $ref: '#/components/responses/Payment-Required'
-        '403':
-          $ref: '#/components/responses/Forbidden'
-        '404':
-          $ref: '#/components/responses/Not-Found'
-        '409':
-          $ref: '#/components/responses/Conflict'
-        '429':
-          $ref: '#/components/responses/Too-Many-Requests'
-        '500':
-          $ref: '#/components/responses/Internal-Server-Error'
-        '503':
-          $ref: '#/components/responses/Service-Unavailable'
-  '/companies/{companyId}/connections/{connectionId}/payables/bills/{billId}/attachments/{attachmentId}/download':
+                      sourceModifiedDate: "2022-05-27T12:38:10Z"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "402":
+          $ref: "#/components/responses/Payment-Required"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/Not-Found"
+        "409":
+          $ref: "#/components/responses/Conflict"
+        "429":
+          $ref: "#/components/responses/Too-Many-Requests"
+        "500":
+          $ref: "#/components/responses/Internal-Server-Error"
+        "503":
+          $ref: "#/components/responses/Service-Unavailable"
+  "/companies/{companyId}/connections/{connectionId}/payables/bills/{billId}/attachments/{attachmentId}/download":
     parameters:
-      - $ref: '#/components/parameters/companyId'
-      - $ref: '#/components/parameters/connectionId'
-      - $ref: '#/components/parameters/billId'
-      - $ref: '#/components/parameters/attachmentId'
+      - $ref: "#/components/parameters/companyId"
+      - $ref: "#/components/parameters/connectionId"
+      - $ref: "#/components/parameters/billId"
+      - $ref: "#/components/parameters/attachmentId"
     get:
       summary: Download bill attachment
       description: |
@@ -1325,7 +1325,7 @@ paths:
       tags:
         - Bills
       responses:
-        '200':
+        "200":
           description: Success
           content:
             application/octet-stream:
@@ -1333,25 +1333,25 @@ paths:
                 title: Data
                 type: string
                 format: binary
-        '401':
-          $ref: '#/components/responses/Unauthorized'
-        '402':
-          $ref: '#/components/responses/Payment-Required'
-        '403':
-          $ref: '#/components/responses/Forbidden'
-        '404':
-          $ref: '#/components/responses/Not-Found'
-        '429':
-          $ref: '#/components/responses/Too-Many-Requests'
-        '500':
-          $ref: '#/components/responses/Internal-Server-Error'
-        '503':
-          $ref: '#/components/responses/Service-Unavailable'
-  '/companies/{companyId}/connections/{connectionId}/payables/bills/{billId}/payment':
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "402":
+          $ref: "#/components/responses/Payment-Required"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/Not-Found"
+        "429":
+          $ref: "#/components/responses/Too-Many-Requests"
+        "500":
+          $ref: "#/components/responses/Internal-Server-Error"
+        "503":
+          $ref: "#/components/responses/Service-Unavailable"
+  "/companies/{companyId}/connections/{connectionId}/payables/bills/{billId}/payment":
     parameters:
-      - $ref: '#/components/parameters/companyId'
-      - $ref: '#/components/parameters/connectionId'
-      - $ref: '#/components/parameters/billId'
+      - $ref: "#/components/parameters/companyId"
+      - $ref: "#/components/parameters/connectionId"
+      - $ref: "#/components/parameters/billId"
       - in: header
         name: Idempotency-Key
         description: A unique identifier to ensure idempotent behaviour for subsequent requests.
@@ -1370,55 +1370,55 @@ paths:
         content:
           application/json:
             schema:
-              $ref: '#/components/schemas/BillPayment/definitions/billPaymentPrototype'
+              $ref: "#/components/schemas/BillPayment/definitions/billPaymentPrototype"
             examples:
               Bill payment example:
                 value:
                   amount: 22
                   currencyRate: 1
-                  date: '2022-10-23T00:00:00.000Z'
+                  date: "2022-10-23T00:00:00.000Z"
                   accountRef:
                     id: 7bda9f44sr56
                   reference: Bill Payment against bill c13e37b6 dfaa-4894-b3be-9fe97bda9f44
       responses:
-        '201':
+        "201":
           description: Created
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/BillPayment'
+                $ref: "#/components/schemas/BillPayment"
               examples:
                 Bill payment:
                   value:
                     id: billPayment-1029932
                     amount: 22
                     currencyRate: 1
-                    date: '2022-10-23T00:00:00.000Z'
+                    date: "2022-10-23T00:00:00.000Z"
                     accountRef:
                       id: 7bda9f44sr56
                     reference: Bill Payment against bill c13e37b6 dfaa-4894-b3be-9fe97bda9f44
-        '400':
-          $ref: '#/components/responses/BadRequest'
-        '401':
-          $ref: '#/components/responses/Unauthorized'
-        '402':
-          $ref: '#/components/responses/Payment-Required'
-        '403':
-          $ref: '#/components/responses/Forbidden'
-        '404':
-          $ref: '#/components/responses/Not-Found'
-        '409':
-          $ref: '#/components/responses/Idempotency-Conflict'
-        '429':
-          $ref: '#/components/responses/Too-Many-Requests'
-        '500':
-          $ref: '#/components/responses/Internal-Server-Error'
-        '503':
-          $ref: '#/components/responses/Service-Unavailable'
-  '/companies/{companyId}/connections/{connectionId}/payables/suppliers':
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "402":
+          $ref: "#/components/responses/Payment-Required"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/Not-Found"
+        "409":
+          $ref: "#/components/responses/Idempotency-Conflict"
+        "429":
+          $ref: "#/components/responses/Too-Many-Requests"
+        "500":
+          $ref: "#/components/responses/Internal-Server-Error"
+        "503":
+          $ref: "#/components/responses/Service-Unavailable"
+  "/companies/{companyId}/connections/{connectionId}/payables/suppliers":
     parameters:
-      - $ref: '#/components/parameters/companyId'
-      - $ref: '#/components/parameters/connectionId'
+      - $ref: "#/components/parameters/companyId"
+      - $ref: "#/components/parameters/connectionId"
     get:
       tags:
         - Suppliers
@@ -1433,7 +1433,7 @@ paths:
         For example, to retrieve only active suppliers (i.e. `status=Active`) or suppliers created within the specified number of days (e.g. `sourceModifiedDate>2023-12-15T00:00:00.000Z`), query the endpoint as follows: `/payables/suppliers?query=sourceModifiedDate>2023-12-15T00:00:00.000Z&&status=Active`.For example, to retrieve active suppliers modified after a particular date use `query=sourceModifiedDate>2023-12-15T00:00:00.000Z&&status=Active`.
       operationId: list-suppliers
       parameters:
-        - $ref: '#/components/parameters/continuationToken'
+        - $ref: "#/components/parameters/continuationToken"
         - name: query
           in: query
           required: false
@@ -1441,23 +1441,23 @@ paths:
             type: string
           examples:
             Source modified date:
-              value: 'sourceModifiedDate>2023-12-15T00:00:00.000Z'
+              value: "sourceModifiedDate>2023-12-15T00:00:00.000Z"
             Status (active):
               value: status=Active
             Status (archived):
               value: status=Archived
             Status (active) & source modified date:
-              value: 'sourceModifiedDate>2023-12-15T00:00:00.000Z&&status=Active'
+              value: "sourceModifiedDate>2023-12-15T00:00:00.000Z&&status=Active"
             Status (archived) & source modified date:
-              value: 'sourceModifiedDate>2023-12-15T00:00:00.000Z&&status=Archived'
-          description: 'Codat query string allows you to filter by `sourceModifiedDate` or if a supplier is `Active` or `Archived` in the accounting software. Learn more about Codat''s query string [here](https://docs.codat.io/using-the-api/querying).'
+              value: "sourceModifiedDate>2023-12-15T00:00:00.000Z&&status=Archived"
+          description: "Codat query string allows you to filter by `sourceModifiedDate` or if a supplier is `Active` or `Archived` in the accounting software. Learn more about Codat's query string [here](https://docs.codat.io/using-the-api/querying)."
       responses:
-        '200':
+        "200":
           description: Success
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/Supplier/definitions/suppliers'
+                $ref: "#/components/schemas/Supplier/definitions/suppliers"
               examples:
                 Suppliers:
                   value:
@@ -1474,12 +1474,12 @@ paths:
                             city: Bakersfield
                             region: California
                             country: USA
-                            postalcode: '93308'
+                            postalcode: "93308"
                         status: Active
                         balance: 100
                         defaultCurrency: GBP
-                        sourceModifiedDate: '2022-10-23T00:00:00Z'
-                      - id: '41'
+                        sourceModifiedDate: "2022-10-23T00:00:00Z"
+                      - id: "41"
                         supplierName: AI Support
                         contactName: AI Support
                         addresses:
@@ -1489,27 +1489,27 @@ paths:
                             country: Djibouti
                         status: Active
                         defaultCurrency: GBP
-                        sourceModifiedDate: '2022-12-07T10:48:18Z'
+                        sourceModifiedDate: "2022-12-07T10:48:18Z"
                     pagination:
                       continuationToken: eyJwYWdlIjoyLCJwYWdlU2l6ZSI6MTAwLCJwYWdlQ291bnQiOjExfQ==
-        '400':
-          $ref: '#/components/responses/Malformed-Query'
-        '401':
-          $ref: '#/components/responses/Unauthorized'
-        '402':
-          $ref: '#/components/responses/Payment-Required'
-        '403':
-          $ref: '#/components/responses/Forbidden'
-        '404':
-          $ref: '#/components/responses/Not-Found'
-        '409':
-          $ref: '#/components/responses/Conflict'
-        '429':
-          $ref: '#/components/responses/Too-Many-Requests'
-        '500':
-          $ref: '#/components/responses/Internal-Server-Error'
-        '503':
-          $ref: '#/components/responses/Service-Unavailable'
+        "400":
+          $ref: "#/components/responses/Malformed-Query"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "402":
+          $ref: "#/components/responses/Payment-Required"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/Not-Found"
+        "409":
+          $ref: "#/components/responses/Conflict"
+        "429":
+          $ref: "#/components/responses/Too-Many-Requests"
+        "500":
+          $ref: "#/components/responses/Internal-Server-Error"
+        "503":
+          $ref: "#/components/responses/Service-Unavailable"
     post:
       tags:
         - Suppliers
@@ -1526,7 +1526,7 @@ paths:
         content:
           application/json:
             schema:
-              $ref: '#/components/schemas/Supplier/definitions/supplierPrototype'
+              $ref: "#/components/schemas/Supplier/definitions/supplierPrototype"
             examples:
               Suppliers:
                 value:
@@ -1545,12 +1545,12 @@ paths:
                   status: Active
                   defaultCurrency: GBP
       responses:
-        '201':
+        "201":
           description: Created
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/Supplier'
+                $ref: "#/components/schemas/Supplier"
               examples:
                 Suppliers:
                   value:
@@ -1569,26 +1569,26 @@ paths:
                         postalCode: EC1N 7TE
                     status: Active
                     defaultCurrency: GBP
-        '400':
-          $ref: '#/components/responses/BadRequest'
-        '401':
-          $ref: '#/components/responses/Unauthorized'
-        '402':
-          $ref: '#/components/responses/Payment-Required'
-        '403':
-          $ref: '#/components/responses/Forbidden'
-        '404':
-          $ref: '#/components/responses/Not-Found'
-        '429':
-          $ref: '#/components/responses/Too-Many-Requests'
-        '500':
-          $ref: '#/components/responses/Internal-Server-Error'
-        '503':
-          $ref: '#/components/responses/Service-Unavailable'
-  '/companies/{companyId}/connections/{connectionId}/payables/bankAccounts':
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "402":
+          $ref: "#/components/responses/Payment-Required"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/Not-Found"
+        "429":
+          $ref: "#/components/responses/Too-Many-Requests"
+        "500":
+          $ref: "#/components/responses/Internal-Server-Error"
+        "503":
+          $ref: "#/components/responses/Service-Unavailable"
+  "/companies/{companyId}/connections/{connectionId}/payables/bankAccounts":
     parameters:
-      - $ref: '#/components/parameters/companyId'
-      - $ref: '#/components/parameters/connectionId'
+      - $ref: "#/components/parameters/companyId"
+      - $ref: "#/components/parameters/connectionId"
     post:
       tags:
         - Bank accounts
@@ -1603,12 +1603,12 @@ paths:
         content:
           application/json:
             schema:
-              $ref: '#/components/schemas/BankAccount/definitions/bankAccountPrototype'
+              $ref: "#/components/schemas/BankAccount/definitions/bankAccountPrototype"
             examples:
               Bank account example:
                 value:
                   id: fb623ab2-f6ff-4b22-b7d3-b7cc2a4aa0ea
-                  nominalCode: '22'
+                  nominalCode: "22"
                   name: Plutus - Payables - Bank Account 12
                   accountNumber: 0120 0440
                   sortCode: 50-50-50
@@ -1617,29 +1617,29 @@ paths:
                   status: Active
                   sourceModifiedDate: 2024-02-22T14:46:43.990Z
       responses:
-        '201':
+        "201":
           description: Created
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/BankAccount'
+                $ref: "#/components/schemas/BankAccount"
               examples: {}
-        '400':
-          $ref: '#/components/responses/BadRequest'
-        '401':
-          $ref: '#/components/responses/Unauthorized'
-        '402':
-          $ref: '#/components/responses/Payment-Required'
-        '403':
-          $ref: '#/components/responses/Forbidden'
-        '404':
-          $ref: '#/components/responses/Not-Found'
-        '429':
-          $ref: '#/components/responses/Too-Many-Requests'
-        '500':
-          $ref: '#/components/responses/Internal-Server-Error'
-        '503':
-          $ref: '#/components/responses/Service-Unavailable'
+        "400":
+          $ref: "#/components/responses/BadRequest"
+        "401":
+          $ref: "#/components/responses/Unauthorized"
+        "402":
+          $ref: "#/components/responses/Payment-Required"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "404":
+          $ref: "#/components/responses/Not-Found"
+        "429":
+          $ref: "#/components/responses/Too-Many-Requests"
+        "500":
+          $ref: "#/components/responses/Internal-Server-Error"
+        "503":
+          $ref: "#/components/responses/Service-Unavailable"
       description: "The *Create bank account* endpoint creates a new [bank account](https://docs.codat.io/sync-for-payables-api#/schemas/BankAccount) for a given company's connection.\r\n\r\n[Bank accounts](https://docs.codat.io/sync-for-payables-api#/schemas/BankAccount) are financial accounts maintained by a bank or other financial institution."
       operationId: create-bank-account
 webhooks:
@@ -1650,40 +1650,40 @@ webhooks:
         content:
           application/json:
             schema:
-              $ref: '#/components/schemas/ClientRateLimitWebhook'
+              $ref: "#/components/schemas/ClientRateLimitWebhook"
             examples:
               Reached:
                 value:
                   id: 743ec94a-8aa4-44bb-8bd4-e1855ee0e74b
                   eventType: client.rateLimit.reached
-                  generatedDate: '2024-09-01T00:00:00Z'
+                  generatedDate: "2024-09-01T00:00:00Z"
                   payload:
                     dailyQuota: 12000
                     quotaRemaining: 0
-                    expiryDate: '2024-09-01T12:14:14Z'
+                    expiryDate: "2024-09-01T12:14:14Z"
       responses:
-        '200':
+        "200":
           description: Return a 200 status to indicate that the webhook was received successfully.
   client.rateLimit.reset:
     post:
-      description: 'Called when your client''s rate limit quota is reset, allowing additional requests to Codat''s API.'
+      description: "Called when your client's rate limit quota is reset, allowing additional requests to Codat's API."
       requestBody:
         content:
           application/json:
             schema:
-              $ref: '#/components/schemas/ClientRateLimitWebhook'
+              $ref: "#/components/schemas/ClientRateLimitWebhook"
             examples:
               Reset:
                 value:
                   id: 743ec94a-8aa4-44bb-8bd4-e1855ee0e74b
                   eventType: client.rateLimit.reset
-                  generatedDate: '2024-09-01T00:00:00Z'
+                  generatedDate: "2024-09-01T00:00:00Z"
                   payload:
                     dailyQuota: 12000
                     quotaRemaining: 11993
-                    expiryDate: '2024-09-01T23:59:99Z'
+                    expiryDate: "2024-09-01T23:59:99Z"
       responses:
-        '200':
+        "200":
           description: Return a 200 status to indicate that the webhook was received successfully.
 components:
   schemas:
@@ -1693,7 +1693,7 @@ components:
       type: object
       properties:
         type:
-          $ref: '#/components/schemas/Address/definitions/addressType'
+          $ref: "#/components/schemas/Address/definitions/addressType"
         line1:
           type: string
           nullable: true
@@ -1713,7 +1713,7 @@ components:
         country:
           type: string
           nullable: true
-          description: 'Country of the customer''s address. For NetSuite, use the 2-digit [ISO 3166](https://en.wikipedia.org/wiki/List_of_ISO_3166_country_codes) country code.'
+          description: "Country of the customer's address. For NetSuite, use the 2-digit [ISO 3166](https://en.wikipedia.org/wiki/List_of_ISO_3166_country_codes) country code."
         postalCode:
           type: string
           nullable: true
@@ -1750,7 +1750,7 @@ components:
         - properties:
             id:
               type: string
-              description: 'Identifier for the attachment, unique for the company in the accounting software.'
+              description: "Identifier for the attachment, unique for the company in the accounting software."
             name:
               type: string
               nullable: true
@@ -1761,20 +1761,20 @@ components:
               description: |-
                 File type of the attachment. This is represented by appending the file type to the [IETF standard file naming requirements](https://tools.ietf.org/html/rfc6838). For example, for a jpeg file the output is **image/jpeg**.
 
-                Supported file types vary per platform. 
+                Supported file types vary per platform.
             dateCreated:
-              $ref: '#/components/schemas/Connection/properties/created'
+              $ref: "#/components/schemas/Connection/properties/created"
             fileSize:
               type: integer
               format: int32
               nullable: true
-              description: 'File size in bytes. For example, if this reads **46153**, then the file size is 46kb.'
+              description: "File size in bytes. For example, if this reads **46153**, then the file size is 46kb."
             includeWhenSent:
               type: boolean
-              description: 'If `true`, then the attachment is included with the associated invoice, bill or direct costs when it is printed, emailed, or sent to a customer, if the underlying accounting software allows this.'
+              description: "If `true`, then the attachment is included with the associated invoice, bill or direct costs when it is printed, emailed, or sent to a customer, if the underlying accounting software allows this."
             sourceModifiedDate:
               allOf:
-                - $ref: '#/components/schemas/Connection/properties/created'
+                - $ref: "#/components/schemas/Connection/properties/created"
                 - description: |-
                     The date when a record was last modified in the accounting software, usually by the business or a business process. For example, when payments are made against an invoice. 
 
@@ -1788,11 +1788,9 @@ components:
       definitions:
         attachments:
           title: Attachments
-          description:
-            $ref: '#/components/schemas/Attachment/description'
           type: array
           items:
-            $ref: '#/components/schemas/Attachment'
+            $ref: "#/components/schemas/Attachment"
     AttachmentUpload:
       title: Attachment upload
       type: object
@@ -1801,7 +1799,7 @@ components:
         - file
       properties:
         file:
-          $ref: '#/components/schemas/AttachmentUpload/definitions/codatFile'
+          $ref: "#/components/schemas/AttachmentUpload/definitions/codatFile"
       definitions:
         codatFile:
           type: string
@@ -1814,7 +1812,7 @@ components:
         - properties:
             id:
               type: string
-              description: 'Identifier for the bank account, unique for the company in the accounting software.'
+              description: "Identifier for the bank account, unique for the company in the accounting software."
             nominalCode:
               type: string
               nullable: true
@@ -1824,7 +1822,7 @@ components:
               nullable: true
               description: Name of the bank account in the accounting software.
             accountType:
-              $ref: '#/components/schemas/BankAccountType'
+              $ref: "#/components/schemas/BankAccountType"
             accountNumber:
               type: string
               nullable: true
@@ -1842,10 +1840,10 @@ components:
                 Xero integrations
                 The sort code is only displayed when the currency = GBP and the sort code and account number sum to 14 digits. For non-GBP accounts, this field is not populated.
             currency:
-              $ref: '#/components/schemas/Bill/properties/currency'
+              $ref: "#/components/schemas/Bill/properties/currency"
               description: Base currency of the bank account.
             status:
-              $ref: '#/components/schemas/BankAccount/definitions/bankAccountStatus'
+              $ref: "#/components/schemas/BankAccount/definitions/bankAccountStatus"
         - title: Source Modified Date
           x-internal: true
           type: object
@@ -1853,7 +1851,7 @@ components:
           properties:
             sourceModifiedDate:
               allOf:
-                - $ref: '#/components/schemas/Connection/properties/created'
+                - $ref: "#/components/schemas/Connection/properties/created"
                 - description: |-
                     The date when a record was last modified in the accounting software, usually by the business or a business process. For example, when payments are made against an invoice. 
 
@@ -1876,17 +1874,17 @@ components:
           type: object
           properties:
             nominalCode:
-              $ref: '#/components/schemas/BankAccount/allOf/0/properties/nominalCode'
+              $ref: "#/components/schemas/BankAccount/allOf/0/properties/nominalCode"
             name:
-              $ref: '#/components/schemas/BankAccount/allOf/0/properties/name'
+              $ref: "#/components/schemas/BankAccount/allOf/0/properties/name"
             accountType:
-              $ref: '#/components/schemas/BankAccountType'
+              $ref: "#/components/schemas/BankAccountType"
             accountNumber:
-              $ref: '#/components/schemas/BankAccount/allOf/0/properties/accountNumber'
+              $ref: "#/components/schemas/BankAccount/allOf/0/properties/accountNumber"
             sortCode:
-              $ref: '#/components/schemas/BankAccount/allOf/0/properties/sortCode'
+              $ref: "#/components/schemas/BankAccount/allOf/0/properties/sortCode"
             currency:
-              $ref: '#/components/schemas/BankAccount/allOf/0/properties/currency'
+              $ref: "#/components/schemas/BankAccount/allOf/0/properties/currency"
           required:
             - name
             - accountType
@@ -1911,21 +1909,21 @@ components:
       properties:
         id:
           type: string
-          description: 'Identifier for the bill, unique for the company in the accounting software.'
+          description: "Identifier for the bill, unique for the company in the accounting software."
         reference:
           type: string
           nullable: true
           description: User-friendly reference for the bill.
         supplierRef:
-          $ref: '#/components/schemas/Supplier/definitions/supplierRef'
+          $ref: "#/components/schemas/Supplier/definitions/supplierRef"
         issueDate:
           allOf:
             - description: Date of the bill as recorded in the accounting software.
-            - $ref: '#/components/schemas/Connection/properties/created'
+            - $ref: "#/components/schemas/Connection/properties/created"
         dueDate:
           allOf:
             - description: Date the supplier is due to be paid.
-            - $ref: '#/components/schemas/Connection/properties/created'
+            - $ref: "#/components/schemas/Connection/properties/created"
         currency:
           title: Currency
           x-internal: true
@@ -1986,13 +1984,13 @@ components:
           nullable: true
           description: Array of Bill line items.
           items:
-            $ref: '#/components/schemas/Bill/definitions/billLineItem'
+            $ref: "#/components/schemas/Bill/definitions/billLineItem"
         status:
-          $ref: '#/components/schemas/Bill/definitions/billStatus'
+          $ref: "#/components/schemas/Bill/definitions/billStatus"
         totalAmount:
           type: number
           format: decimal
-          description: 'Amount of the bill, including tax.'
+          description: "Amount of the bill, including tax."
         amountDue:
           type: number
           format: decimal
@@ -2000,7 +1998,7 @@ components:
           description: Amount outstanding on the bill.
         sourceModifiedDate:
           allOf:
-            - $ref: '#/components/schemas/Connection/properties/created'
+            - $ref: "#/components/schemas/Connection/properties/created"
             - description: |-
                 The date when a record was last modified in the accounting software, usually by the business or a business process. For example, when payments are made against an invoice. 
 
@@ -2023,21 +2021,21 @@ components:
           type: object
           properties:
             reference:
-              $ref: '#/components/schemas/Bill/properties/reference'
+              $ref: "#/components/schemas/Bill/properties/reference"
             supplierRef:
-              $ref: '#/components/schemas/Supplier/definitions/supplierRef'
+              $ref: "#/components/schemas/Supplier/definitions/supplierRef"
             issueDate:
-              $ref: '#/components/schemas/Bill/properties/issueDate'
+              $ref: "#/components/schemas/Bill/properties/issueDate"
             dueDate:
-              $ref: '#/components/schemas/Bill/properties/dueDate'
+              $ref: "#/components/schemas/Bill/properties/dueDate"
             currency:
-              $ref: '#/components/schemas/Bill/properties/currency'
+              $ref: "#/components/schemas/Bill/properties/currency"
             currencyRate:
-              $ref: '#/components/schemas/Bill/properties/currencyRate'
+              $ref: "#/components/schemas/Bill/properties/currencyRate"
             lineItems:
-              $ref: '#/components/schemas/Bill/properties/lineItems'
+              $ref: "#/components/schemas/Bill/properties/lineItems"
             status:
-              $ref: '#/components/schemas/Bill/definitions/billStatus'
+              $ref: "#/components/schemas/Bill/definitions/billStatus"
           required:
             - supplierRef
             - issueDate
@@ -2076,19 +2074,19 @@ components:
               format: decimal
               description: Amount of tax applied to the line item.
             accountRef:
-              $ref: '#/components/schemas/Bill/definitions/billAccountRef'
+              $ref: "#/components/schemas/Bill/definitions/billAccountRef"
             totalAmount:
               type: number
               format: decimal
               nullable: true
-              description: 'Total amount of the line, including tax.'
+              description: "Total amount of the line, including tax."
             taxRateRef:
-              $ref: '#/components/schemas/Bill/definitions/billTaxRateRef'
+              $ref: "#/components/schemas/Bill/definitions/billTaxRateRef"
             trackingRefs:
               type: array
               nullable: true
               items:
-                $ref: '#/components/schemas/Bill/definitions/trackingRef'
+                $ref: "#/components/schemas/Bill/definitions/trackingRef"
           required:
             - quantity
             - unitAmount
@@ -2100,7 +2098,7 @@ components:
           properties:
             id:
               type: string
-              description: '''id'' from the Accounts data type.'
+              description: "'id' from the Accounts data type."
         billTaxRateRef:
           title: Tax rate reference
           type: object
@@ -2116,9 +2114,9 @@ components:
             results:
               type: array
               items:
-                $ref: '#/components/schemas/Bill'
+                $ref: "#/components/schemas/Bill"
             pagination:
-              $ref: '#/components/schemas/Pagination'
+              $ref: "#/components/schemas/Pagination"
         trackingRef:
           type: object
           title: Tracking reference
@@ -2156,23 +2154,23 @@ components:
           examples:
             - 2022-10-23T11:03:35.000Z
         payload:
-          $ref: '#/components/schemas/BillEventWebhook/definitions/billEventPayload'
+          $ref: "#/components/schemas/BillEventWebhook/definitions/billEventPayload"
       definitions:
         billEventPayload:
           title: Bill event payload
           type: object
           properties:
             companyId:
-              $ref: '#/components/parameters/companyId/schema'
+              $ref: "#/components/parameters/companyId/schema"
             connectionId:
-              $ref: '#/components/parameters/connectionId/schema'
+              $ref: "#/components/parameters/connectionId/schema"
             pushOperationKey:
               type: string
               format: uuid
               example: 2e9d2c44-f675-40ba-8049-353bfcb5e171
               description: Unique identifier for the push operation.
             bill:
-              $ref: '#/components/schemas/Bill'
+              $ref: "#/components/schemas/Bill"
     BillMappingOptions:
       x-internal: true
       title: Mapping options bills
@@ -2182,13 +2180,13 @@ components:
         accounts:
           type: array
           items:
-            $ref: '#/components/schemas/BillMappingOptions/definitions/accountMappingOption'
+            $ref: "#/components/schemas/BillMappingOptions/definitions/accountMappingOption"
         taxRates:
           type: array
           items:
-            $ref: '#/components/schemas/BillMappingOptions/definitions/taxRateMappingOption'
+            $ref: "#/components/schemas/BillMappingOptions/definitions/taxRateMappingOption"
         pagination:
-          $ref: '#/components/schemas/Pagination'
+          $ref: "#/components/schemas/Pagination"
       definitions:
         accountMappingOption:
           title: Account mapping option
@@ -2197,13 +2195,13 @@ components:
             - properties:
                 id:
                   type: string
-                  description: 'Identifier for the account, unique for the company.'
+                  description: "Identifier for the account, unique for the company."
                   example: 1b6266d1-1e44-46c5-8eb5-a8f98e03124e
                 nominalCode:
                   type: string
                   nullable: true
                   description: Reference given to each nominal account for a business. It ensures money is allocated to the correct account. This code isn't a unique identifier in the Codat system.
-                  example: '610'
+                  example: "610"
                 name:
                   type: string
                   nullable: true
@@ -2215,10 +2213,10 @@ components:
                   description: Type of account.
                   example: Liability
                 currency:
-                  $ref: '#/components/schemas/Bill/properties/currency'
+                  $ref: "#/components/schemas/Bill/properties/currency"
                 status:
-                  $ref: '#/components/schemas/BillMappingOptions/definitions/accountStatus'
-            - $ref: '#/components/schemas/BankAccount/allOf/1'
+                  $ref: "#/components/schemas/BillMappingOptions/definitions/accountStatus"
+            - $ref: "#/components/schemas/BankAccount/allOf/1"
         taxRateMappingOption:
           title: Tax rate mapping option
           type: object
@@ -2226,7 +2224,7 @@ components:
             - properties:
                 id:
                   type: string
-                  description: 'Identifier for the tax rate, unique for the company in the accounting software.'
+                  description: "Identifier for the tax rate, unique for the company in the accounting software."
                   example: d2939064-dd3a-4c0f-9865-a238c2193515
                 name:
                   type: string
@@ -2255,7 +2253,7 @@ components:
                   description: |-
                     Status of the tax rate in the accounting software.  
                     - `Active` - An active tax rate in use by a company.  
-                    - `Archived` - A tax rate that has been archived or is inactive in the accounting software.  
+                    - `Archived` - A tax rate that has been archived or is inactive in the accounting software.
         accountStatus:
           type: string
           description: The current status of the account.
@@ -2266,11 +2264,11 @@ components:
     BillPayment:
       title: Bill payment
       type: object
-      description: ''
+      description: ""
       properties:
         id:
           type: string
-          description: 'Identifier for the bill payment, unique for the company in the accounting software.'
+          description: "Identifier for the bill payment, unique for the company in the accounting software."
         amount:
           type: number
           format: decimal
@@ -2278,7 +2276,7 @@ components:
           example: 1329.54
         date:
           allOf:
-            - $ref: '#/components/schemas/Connection/properties/created'
+            - $ref: "#/components/schemas/Connection/properties/created"
             - description: Date the bill payment was recorded in the accounting software.
         reference:
           type: string
@@ -2286,24 +2284,24 @@ components:
           description: Additional information associated with the payment.
           example: Bill Payment against bill c13e37b6-dfaa-4894-b3be-9fe97bda9f44
         accountRef:
-          $ref: '#/components/schemas/BillPayment/definitions/billPaymentAccountRef'
+          $ref: "#/components/schemas/BillPayment/definitions/billPaymentAccountRef"
         currencyRate:
-          $ref: '#/components/schemas/Bill/properties/currencyRate'
+          $ref: "#/components/schemas/Bill/properties/currencyRate"
       definitions:
         billPaymentPrototype:
           title: Bill payment prototype
           type: object
           properties:
             amount:
-              $ref: '#/components/schemas/BillPayment/properties/amount'
+              $ref: "#/components/schemas/BillPayment/properties/amount"
             date:
-              $ref: '#/components/schemas/BillPayment/properties/date'
+              $ref: "#/components/schemas/BillPayment/properties/date"
             reference:
-              $ref: '#/components/schemas/BillPayment/properties/reference'
+              $ref: "#/components/schemas/BillPayment/properties/reference"
             accountRef:
-              $ref: '#/components/schemas/BillPayment/definitions/billPaymentAccountRef'
+              $ref: "#/components/schemas/BillPayment/definitions/billPaymentAccountRef"
             currencyRate:
-              $ref: '#/components/schemas/Bill/properties/currencyRate'
+              $ref: "#/components/schemas/Bill/properties/currencyRate"
           required:
             - amount
             - date
@@ -2319,7 +2317,7 @@ components:
             - id
       example:
         amount: 22
-        date: '2022-10-23T00:00:00.000Z'
+        date: "2022-10-23T00:00:00.000Z"
         reference: Bill Payment against bill c13e37b6 dfaa-4894-b3be-9fe97bda9f44
         accountRef:
           id: 9e32cbf8-e7d5-4d4d-a593-08d550682aab
@@ -2340,10 +2338,10 @@ components:
             - client.rateLimit.reset
             - client.rateLimit.reached
         generatedDate:
-          $ref: '#/components/schemas/Connection/properties/created'
+          $ref: "#/components/schemas/Connection/properties/created"
           description: The date time in UTC the event was generated in Codat.
         payload:
-          $ref: '#/components/schemas/ClientRateLimitWebhook/definitions/clientRateLimitWebhookPayload'
+          $ref: "#/components/schemas/ClientRateLimitWebhook/definitions/clientRateLimitWebhookPayload"
       definitions:
         clientRateLimitWebhookPayload:
           title: Client rate limit webhook payload
@@ -2356,7 +2354,7 @@ components:
               type: integer
               description: Total number of requests remaining for your client.
             expiryDate:
-              $ref: '#/components/schemas/Connection/properties/created'
+              $ref: "#/components/schemas/Connection/properties/created"
               description: The date time in UTC when your daily quota is reset.
     Companies:
       title: Companies
@@ -2367,44 +2365,44 @@ components:
             results:
               type: array
               items:
-                $ref: '#/components/schemas/Company'
-        - $ref: '#/components/schemas/PagingInfo'
+                $ref: "#/components/schemas/Company"
+        - $ref: "#/components/schemas/PagingInfo"
     Company:
       title: Company
       description: "\uFEFFIn Codat, a company represents a business sharing access to their data. Each company can have multiple [connections](https://docs.codat.io/sync-for-payables-api#/schemas/Connection) to different data sources such as one connection to [Xero](https://docs.codat.io/integrations/accounting/xero/accounting-xero) for accounting data, two connections to [Plaid](https://docs.codat.io/integrations/banking/plaid/banking-plaid) for two bank accounts and a connection to [Zettle](https://docs.codat.io/integrations/commerce/zettle/commerce-zettle) for POS data.\n\nTypically each company is one of your customers.\n\nWhen you create a company, you can specify a `name` and we will automatically generate a unique `id` for the company. You can also add a `description` to store any additional information about the company."
       type: object
       allOf:
-        - $ref: '#/components/schemas/Company/definitions/companyDetails'
+        - $ref: "#/components/schemas/Company/definitions/companyDetails"
         - type: object
           properties:
             dataConnections:
               type: array
               items:
-                $ref: '#/components/schemas/Connection'
+                $ref: "#/components/schemas/Connection"
       definitions:
         companyDetails:
           title: Company details
           type: object
           properties:
             id:
-              $ref: '#/components/parameters/companyId/schema'
+              $ref: "#/components/parameters/companyId/schema"
             name:
               type: string
               description: The name of the company
               example: Codat Ltd.
             description:
-              $ref: '#/components/schemas/CompanyRequestBody/properties/description'
+              $ref: "#/components/schemas/CompanyRequestBody/properties/description"
               nullable: true
             redirect:
               type: string
               format: uri
-              description: 'The `redirect` [Link URL](https://docs.codat.io/auth-flow/authorize-hosted-link) enabling the customer to start their auth flow journey for the company.'
-              example: 'https://link.codat.io/company/27628208-459c-46a2-a705-5641ce25f739'
+              description: "The `redirect` [Link URL](https://docs.codat.io/auth-flow/authorize-hosted-link) enabling the customer to start their auth flow journey for the company."
+              example: "https://link.codat.io/company/27628208-459c-46a2-a705-5641ce25f739"
             lastSync:
-              $ref: '#/components/schemas/Connection/properties/created'
+              $ref: "#/components/schemas/Connection/properties/created"
               nullable: true
             created:
-              $ref: '#/components/schemas/Connection/properties/created'
+              $ref: "#/components/schemas/Connection/properties/created"
             createdByUserName:
               type: string
               description: Name of user that created the company in Codat.
@@ -2419,13 +2417,13 @@ components:
               type: object
               maxProperties: 10
               propertyNames:
-                pattern: '^.{1,27}$'
+                pattern: "^.{1,27}$"
               additionalProperties:
                 type: string
                 maxLength: 100
               description: A collection of user-defined key-value pairs that store custom metadata against the company.
             referenceParentCompany:
-              $ref: '#/components/schemas/Company/definitions/companyReference'
+              $ref: "#/components/schemas/Company/definitions/companyReference"
               nullable: true
               description: The parent entity or controlling organization of this company. Null if the company has no parent.
             referenceSubsidiaryCompanies:
@@ -2434,7 +2432,7 @@ components:
               description: A list of subsidiary companies owned or controlled by this entity. Empty if the company has no children.
               minItems: 0
               items:
-                $ref: '#/components/schemas/Company/definitions/companyReference'
+                $ref: "#/components/schemas/Company/definitions/companyReference"
           required:
             - id
             - name
@@ -2444,11 +2442,11 @@ components:
           type: object
           properties:
             id:
-              $ref: '#/components/parameters/companyId/schema'
+              $ref: "#/components/parameters/companyId/schema"
             name:
-              $ref: '#/components/schemas/Company/definitions/companyDetails/properties/name'
+              $ref: "#/components/schemas/Company/definitions/companyDetails/properties/name"
             description:
-              $ref: '#/components/schemas/Company/definitions/companyDetails/properties/description'
+              $ref: "#/components/schemas/Company/definitions/companyDetails/properties/description"
             links:
               type: object
               description: A collection of links for the company.
@@ -2458,13 +2456,13 @@ components:
                   format: uri
                   description: Link to the company page in the portal.
             tags:
-              $ref: '#/components/schemas/Company/definitions/companyDetails/properties/tags'
+              $ref: "#/components/schemas/Company/definitions/companyDetails/properties/tags"
       examples:
         - id: 0498e921-9b53-4396-a412-4f2f5983b0a2
           name: string
-          redirect: 'https://link.codat.io/company/27628208-459c-46a2-a705-5641ce25f739'
-          lastSync: '2022-01-01T12:00:00.000Z'
-          created: '2022-01-01T12:00:00.000Z'
+          redirect: "https://link.codat.io/company/27628208-459c-46a2-a705-5641ce25f739"
+          lastSync: "2022-01-01T12:00:00.000Z"
+          created: "2022-01-01T12:00:00.000Z"
           createdByUserName: string
           tags:
             region: us
@@ -2475,10 +2473,10 @@ components:
               integrationKey: dfxm
               sourceId: bdd831ce-eebd-4896-89a7-20e5ee8989ee
               platformName: Basiq
-              linkUrl: 'https://link-api.codat.io/companies/86bd88cb-44ab-4dfb-b32f-87b19b14287f/connections/ee2eb431-c0fa-4dc9-93fa-d29781c12bcd/start'
+              linkUrl: "https://link-api.codat.io/companies/86bd88cb-44ab-4dfb-b32f-87b19b14287f/connections/ee2eb431-c0fa-4dc9-93fa-d29781c12bcd/start"
               status: Linked
-              lastSync: '2022-10-27T10:22:43.6464237Z'
-              created: '2022-10-27T09:53:29Z'
+              lastSync: "2022-10-27T10:22:43.6464237Z"
+              created: "2022-10-27T09:53:29Z"
               sourceType: Banking
           products:
             - spend-insights
@@ -2510,9 +2508,9 @@ components:
         description:
           type: string
           example: Requested early access to the new financing scheme.
-          description: 'Additional information about the company. This can be used to store foreign IDs, references, etc.'
+          description: "Additional information about the company. This can be used to store foreign IDs, references, etc."
         tags:
-          $ref: '#/components/schemas/Company/definitions/companyDetails/properties/tags'
+          $ref: "#/components/schemas/Company/definitions/companyDetails/properties/tags"
       required:
         - name
     CompanyUpdateRequest:
@@ -2527,16 +2525,16 @@ components:
           minLength: 1
           example: Bank of Dave
         description:
-          $ref: '#/components/schemas/CompanyRequestBody/properties/description'
+          $ref: "#/components/schemas/CompanyRequestBody/properties/description"
         tags:
-          $ref: '#/components/schemas/Company/definitions/companyDetails/properties/tags'
+          $ref: "#/components/schemas/Company/definitions/companyDetails/properties/tags"
     Connection:
       title: Connection
       description: "\uFEFFA connection represents a [company's](https://docs.codat.io/sync-for-payables-api#/schemas/Company) connection to a data source and allows you to synchronize data (pull and/or push) with that source.\n\nA company can have multiple data connections depending on the type of data source it is connecting to. For example, a single company can link to:\n\n- [Accounting data](https://docs.codat.io/accounting-api/overview) - 1 active connection.\n- [Banking data](https://docs.codat.io/banking-api/overview) - Multiple active connections.\n- [Commerce data](https://docs.codat.io/commerce-api/overview) - Multiple active connections.\nAny combination of accounting, banking, and commerce data connections is allowed.\n\nBefore you can use a data connection to pull or push data, the company must grant you access to their business data by [linking the connection](https://docs.codat.io/auth-flow/overview)."
       type: object
       properties:
         id:
-          $ref: '#/components/parameters/connectionId/schema'
+          $ref: "#/components/parameters/connectionId/schema"
         integrationId:
           type: string
           format: uuid
@@ -2549,7 +2547,7 @@ components:
           type: string
           format: uuid
           example: 35b92968-9851-4095-ad60-395c95cbcba4
-          description: 'A source-specific ID used to distinguish between different sources originating from the same data connection. In general, a data connection is a single data source. However, for TrueLayer, `sourceId` is associated with a specific bank and has a many-to-one relationship with the `integrationId`.'
+          description: "A source-specific ID used to distinguish between different sources originating from the same data connection. In general, a data connection is a single data source. However, for TrueLayer, `sourceId` is associated with a specific bank and has a many-to-one relationship with the `integrationId`."
         sourceType:
           title: Source Type
           description: The type of platform of the connection.
@@ -2570,11 +2568,11 @@ components:
           type: string
           format: uri
           description: The link URL your customers can use to authorize access to their business application.
-          example: 'https://link-api.codat.io/companies/86bd88cb-44ab-4dfb-b32f-87b19b14287f/connections/2e2eb431-c1fa-4dc9-93fa-d29781c12bcd/start'
+          example: "https://link-api.codat.io/companies/86bd88cb-44ab-4dfb-b32f-87b19b14287f/connections/2e2eb431-c1fa-4dc9-93fa-d29781c12bcd/start"
         status:
-          $ref: '#/components/schemas/Connection/definitions/dataConnectionStatus'
+          $ref: "#/components/schemas/Connection/definitions/dataConnectionStatus"
         lastSync:
-          $ref: '#/components/schemas/Connection/properties/created'
+          $ref: "#/components/schemas/Connection/properties/created"
           nullable: true
         created:
           title: Date time
@@ -2606,7 +2604,7 @@ components:
           type: array
           nullable: true
           items:
-            $ref: '#/components/schemas/Connection/definitions/dataConnectionError'
+            $ref: "#/components/schemas/Connection/definitions/dataConnectionError"
         connectionInfo:
           type: object
           nullable: true
@@ -2646,7 +2644,7 @@ components:
               type: string
               description: A message about a error returned by Codat.
             erroredOnUtc:
-              $ref: '#/components/schemas/Connection/properties/created'
+              $ref: "#/components/schemas/Connection/properties/created"
             status:
               title: Error status
               description: The current status of a transient error. Null statuses indicate that the error is not transient.
@@ -2658,7 +2656,7 @@ components:
             resolvedOnUtc:
               description: The datetime in Utc that the error was resolved.
               nullable: true
-              $ref: '#/components/schemas/Connection/properties/created'
+              $ref: "#/components/schemas/Connection/properties/created"
         dataConnectionSourceType:
           title: Source Type
           description: The type of platform of the connection.
@@ -2678,10 +2676,10 @@ components:
         integrationKey: dfxm
         sourceId: bdd831ce-eebd-4896-89a7-20e5ee8989ee
         platformName: Basiq
-        linkUrl: 'https://link-api.codat.io/companies/86bd88cb-44ab-4dfb-b32f-87b19b14287f/connections/ee2eb431-c0fa-4dc9-93fa-d29781c12bcd/start'
+        linkUrl: "https://link-api.codat.io/companies/86bd88cb-44ab-4dfb-b32f-87b19b14287f/connections/ee2eb431-c0fa-4dc9-93fa-d29781c12bcd/start"
         status: Linked
-        lastSync: '2022-10-27T10:22:43.6464237Z'
-        created: '2022-10-27T09:53:29Z'
+        lastSync: "2022-10-27T10:22:43.6464237Z"
+        created: "2022-10-27T09:53:29Z"
         sourceType: Banking
     Connections:
       title: Connections
@@ -2692,8 +2690,8 @@ components:
             results:
               type: array
               items:
-                $ref: '#/components/schemas/Connection'
-        - $ref: '#/components/schemas/PagingInfo'
+                $ref: "#/components/schemas/Connection"
+        - $ref: "#/components/schemas/PagingInfo"
     DataStatus:
       title: Data status
       description: Describes the state of data in the Codat cache for a company and data type
@@ -2753,9 +2751,9 @@ components:
             - commerce-transactions
           example: invoices
         lastSuccessfulSync:
-          $ref: '#/components/schemas/Connection/properties/created'
+          $ref: "#/components/schemas/Connection/properties/created"
         currentStatus:
-          $ref: '#/components/schemas/PullOperation/properties/status'
+          $ref: "#/components/schemas/PullOperation/properties/status"
         latestSyncId:
           type: string
           description: Unique identifier for most recent sync of data type.
@@ -2768,13 +2766,13 @@ components:
           example: 8220fc90-55b6-47bc-9417-48ac6ea93101
       examples:
         - dataType: string
-          lastSuccessfulSync: '2022-01-01T13:00:00.000Z'
+          lastSuccessfulSync: "2022-01-01T13:00:00.000Z"
           currentStatus: string
           latestSyncId: ad474a37-2003-478e-baee-9af9f1ec2fe3
           latestSuccessfulSyncId: 8220fc90-55b6-47bc-9417-48ac6ea93101
     DataType:
       x-internal: true
-      $ref: '#/components/schemas/DataStatus/properties/dataType'
+      $ref: "#/components/schemas/DataStatus/properties/dataType"
     ErrorMessage:
       title: Error message
       type: object
@@ -2793,10 +2791,10 @@ components:
           type: string
           description: Unique identifier used to propagate to all downstream services and determine the source of the error.
         validation:
-          $ref: '#/components/schemas/ErrorMessage/definitions/errorValidation'
+          $ref: "#/components/schemas/ErrorMessage/definitions/errorValidation"
         canBeRetried:
           type: string
-          description: '`True` if the error occurred transiently and can be retried.'
+          description: "`True` if the error occurred transiently and can be retried."
         detailedErrorCode:
           type: integer
           description: Machine readable error code used to automate processes based on the code returned.
@@ -2805,18 +2803,18 @@ components:
           title: Validation error
           type: object
           nullable: true
-          description: 'A human-readable object describing validation decisions Codat has made. If an operation has failed because of validation errors, they will be detailed here.'
+          description: "A human-readable object describing validation decisions Codat has made. If an operation has failed because of validation errors, they will be detailed here."
           properties:
             errors:
               type: array
               nullable: true
               items:
-                $ref: '#/components/schemas/ErrorMessage/definitions/errorValidationItem'
+                $ref: "#/components/schemas/ErrorMessage/definitions/errorValidationItem"
             warnings:
               type: array
               nullable: true
               items:
-                $ref: '#/components/schemas/ErrorMessage/definitions/errorValidationItem'
+                $ref: "#/components/schemas/ErrorMessage/definitions/errorValidationItem"
         errorValidationItem:
           title: Validation error item
           type: object
@@ -2840,7 +2838,7 @@ components:
       properties:
         continuationToken:
           type: string
-          description: 'A continuation token indicating there are more results to be fetched. Supply this value in the `continuationToken` query parameter in the next request to fetch the next set of results. Once no more results are available, the continuation token will not be present in the response.'
+          description: "A continuation token indicating there are more results to be fetched. Supply this value in the `continuationToken` query parameter in the next request to fetch the next set of results. Once no more results are available, the continuation token will not be present in the response."
     PagingInfo:
       type: object
       title: Pagination information
@@ -2857,7 +2855,7 @@ components:
           type: integer
           description: Total number of items.
         _links:
-          $ref: '#/components/schemas/PagingInfo/definitions/links'
+          $ref: "#/components/schemas/PagingInfo/definitions/links"
       definitions:
         links:
           title: Hal Links
@@ -2867,13 +2865,13 @@ components:
             - current
           properties:
             self:
-              $ref: '#/components/schemas/PagingInfo/definitions/halRef'
+              $ref: "#/components/schemas/PagingInfo/definitions/halRef"
             current:
-              $ref: '#/components/schemas/PagingInfo/definitions/halRef'
+              $ref: "#/components/schemas/PagingInfo/definitions/halRef"
             next:
-              $ref: '#/components/schemas/PagingInfo/definitions/halRef'
+              $ref: "#/components/schemas/PagingInfo/definitions/halRef"
             previous:
-              $ref: '#/components/schemas/PagingInfo/definitions/halRef'
+              $ref: "#/components/schemas/PagingInfo/definitions/halRef"
           examples:
             - self:
                 href: /companies
@@ -2898,9 +2896,9 @@ components:
           totalResults: 1
           _links:
             self:
-              href: '/companies/{id}/data/{dataType}'
+              href: "/companies/{id}/data/{dataType}"
             current:
-              href: '/companies/{id}/data/{dataType}?page=1&pageSize=10'
+              href: "/companies/{id}/data/{dataType}?page=1&pageSize=10"
     PaymentMappingOptions:
       x-internal: true
       title: Mapping Options Payments
@@ -2910,9 +2908,9 @@ components:
         bankAccounts:
           type: array
           items:
-            $ref: '#/components/schemas/PaymentMappingOptions/definitions/bankAccountMappingOption'
+            $ref: "#/components/schemas/PaymentMappingOptions/definitions/bankAccountMappingOption"
         pagination:
-          $ref: '#/components/schemas/Pagination'
+          $ref: "#/components/schemas/Pagination"
       definitions:
         bankAccountMappingOption:
           title: Bank account mapping option
@@ -2921,7 +2919,7 @@ components:
             - properties:
                 id:
                   type: string
-                  description: 'Identifier for the account, unique for the company in the accounting software.'
+                  description: "Identifier for the account, unique for the company in the accounting software."
                   example: 3d5a8e00-d108-4045-8823-7f342676cffa
                 name:
                   type: string
@@ -2953,10 +2951,10 @@ components:
                   nullable: true
                   description: The bank account's base currency.
                 status:
-                  $ref: '#/components/schemas/PaymentMappingOptions/definitions/bankAccountStatus'
+                  $ref: "#/components/schemas/PaymentMappingOptions/definitions/bankAccountStatus"
                 accountType:
-                  $ref: '#/components/schemas/BankAccountType'
-            - $ref: '#/components/schemas/BankAccount/allOf/1'
+                  $ref: "#/components/schemas/BankAccountType"
+            - $ref: "#/components/schemas/BankAccount/allOf/1"
         bankAccountStatus:
           type: string
           description: The current status of the bank account.
@@ -3021,24 +3019,24 @@ components:
           type: string
           nullable: true
           description: Additional information about the dataset status.
-          example: 'Paused until 2022-10-23T00:00:00.000Z'
+          example: "Paused until 2022-10-23T00:00:00.000Z"
         errorMessage:
           type: string
           nullable: true
           description: A message about a transient or persistent error returned by Codat or the source platform.
         requested:
-          $ref: '#/components/schemas/Connection/properties/created'
+          $ref: "#/components/schemas/Connection/properties/created"
         completed:
-          $ref: '#/components/schemas/Connection/properties/created'
+          $ref: "#/components/schemas/Connection/properties/created"
         progress:
           type: integer
           description: An integer signifying the progress of the pull operation.
         isCompleted:
           type: boolean
-          description: '`True` if the pull operation is completed successfully. The `isCompleted` property is not queryable. To filter failed pull operations, query by `status!=Complete&&status!=NotSupported` instead.'
+          description: "`True` if the pull operation is completed successfully. The `isCompleted` property is not queryable. To filter failed pull operations, query by `status!=Complete&&status!=NotSupported` instead."
         isErrored:
           type: boolean
-          description: '`True` if the pull operation entered an error state.'
+          description: "`True` if the pull operation entered an error state."
       required:
         - id
         - companyId
@@ -3055,8 +3053,8 @@ components:
           connectionId: 51baa045-4836-4317-a42e-3542e991e581
           dataType: invoices
           status: Initial
-          statusDescription: 'Paused until 2022-10-23T00:00:00.000Z'
-          requested: '2022-11-14T11:18:37.2798351Z'
+          statusDescription: "Paused until 2022-10-23T00:00:00.000Z"
+          requested: "2022-11-14T11:18:37.2798351Z"
           progress: 10
           isCompleted: false
           isErrored: false
@@ -3069,8 +3067,8 @@ components:
             results:
               type: array
               items:
-                $ref: '#/components/schemas/PullOperation'
-        - $ref: '#/components/schemas/PagingInfo'
+                $ref: "#/components/schemas/PullOperation"
+        - $ref: "#/components/schemas/PagingInfo"
     PushOperation:
       title: Push operation
       type: object
@@ -3079,26 +3077,26 @@ components:
         changes:
           type: array
           nullable: true
-          description: 'Contains a single entry that communicates which record has changed and the manner in which it changed. '
+          description: "Contains a single entry that communicates which record has changed and the manner in which it changed. "
           items:
-            $ref: '#/components/schemas/PushOperation/definitions/pushOperationChange'
+            $ref: "#/components/schemas/PushOperation/definitions/pushOperationChange"
         dataType:
-          $ref: '#/components/schemas/DataStatus/properties/dataType'
-          description: 'The type of data being pushed, eg invoices, customers.'
+          $ref: "#/components/schemas/DataStatus/properties/dataType"
+          description: "The type of data being pushed, eg invoices, customers."
         companyId:
-          $ref: '#/components/parameters/companyId/schema'
+          $ref: "#/components/parameters/companyId/schema"
         pushOperationKey:
           type: string
           format: uuid
-          description: 'A unique identifier generated by Codat to represent this single push operation. This identifier can be used to track the status of the push, and should be persisted.'
+          description: "A unique identifier generated by Codat to represent this single push operation. This identifier can be used to track the status of the push, and should be persisted."
         dataConnectionKey:
-          $ref: '#/components/parameters/connectionId/schema'
+          $ref: "#/components/parameters/connectionId/schema"
         requestedOnUtc:
-          $ref: '#/components/schemas/Connection/properties/created'
+          $ref: "#/components/schemas/Connection/properties/created"
           description: The datetime when the push was requested.
         completedOnUtc:
-          $ref: '#/components/schemas/Connection/properties/created'
-          description: 'The datetime when the push was completed, null if Pending.'
+          $ref: "#/components/schemas/Connection/properties/created"
+          description: "The datetime when the push was completed, null if Pending."
         timeoutInMinutes:
           type: integer
           format: int32
@@ -3111,13 +3109,13 @@ components:
           deprecated: true
           description: Number of seconds the push operation must complete within before it times out.
         status:
-          $ref: '#/components/schemas/PushOperation/definitions/pushOperationStatus'
+          $ref: "#/components/schemas/PushOperation/definitions/pushOperationStatus"
         errorMessage:
           type: string
           nullable: true
           description: A message about the error.
         validation:
-          $ref: '#/components/schemas/PushOperation/definitions/validation'
+          $ref: "#/components/schemas/PushOperation/definitions/validation"
         statusCode:
           type: integer
           description: Push status code.
@@ -3132,18 +3130,18 @@ components:
         validation:
           type: object
           title: Validation
-          description: 'A human-readable object describing validation decisions Codat has made when pushing data into the platform. If a push has failed because of validation errors, they will be detailed here.'
+          description: "A human-readable object describing validation decisions Codat has made when pushing data into the platform. If a push has failed because of validation errors, they will be detailed here."
           properties:
             errors:
               type: array
               nullable: true
               items:
-                $ref: '#/components/schemas/PushOperation/definitions/validationItem'
+                $ref: "#/components/schemas/PushOperation/definitions/validationItem"
             warnings:
               type: array
               nullable: true
               items:
-                $ref: '#/components/schemas/PushOperation/definitions/validationItem'
+                $ref: "#/components/schemas/PushOperation/definitions/validationItem"
         validationItem:
           title: Validation item
           type: object
@@ -3180,7 +3178,7 @@ components:
               type: string
               description: Unique identifier for a push operation.
             dataType:
-              $ref: '#/components/schemas/DataStatus/properties/dataType'
+              $ref: "#/components/schemas/DataStatus/properties/dataType"
               nullable: true
           additionalProperties: false
         pushOperationStatus:
@@ -3196,9 +3194,9 @@ components:
           type: object
           properties:
             type:
-              $ref: '#/components/schemas/PushOperation/definitions/pushChangeType'
+              $ref: "#/components/schemas/PushOperation/definitions/pushChangeType"
             recordRef:
-              $ref: '#/components/schemas/PushOperation/definitions/pushOperationRef'
+              $ref: "#/components/schemas/PushOperation/definitions/pushOperationRef"
             attachmentId:
               type: string
               description: Unique identifier for the attachment created otherwise null.
@@ -3212,8 +3210,8 @@ components:
             results:
               type: array
               items:
-                $ref: '#/components/schemas/PushOperation'
-        - $ref: '#/components/schemas/PagingInfo'
+                $ref: "#/components/schemas/PushOperation"
+        - $ref: "#/components/schemas/PagingInfo"
     Supplier:
       title: Supplier
       description: "\uFEFFSuppliers are people or organizations that provide something, such as a product or service. Use the [List suppliers](https://docs.codat.io/sync-for-payables-v2-api#/operations/list-suppliers) endpoint to retrieve a list of all suppliers for a company.\n\nSuppliers' data links to accounts payable [bills](https://docs.codat.io/sync-for-payables-v2-api#/schemas/Bill).\n "
@@ -3221,10 +3219,10 @@ components:
       properties:
         id:
           type: string
-          description: 'Identifier for the supplier, unique to the company in the accounting software.'
+          description: "Identifier for the supplier, unique to the company in the accounting software."
         supplierName:
           type: string
-          description: 'Name of the supplier as recorded in the accounting system, typically the company name.'
+          description: "Name of the supplier as recorded in the accounting system, typically the company name."
         contactName:
           type: string
           nullable: true
@@ -3246,9 +3244,9 @@ components:
           nullable: true
           description: An array of Addresses.
           items:
-            $ref: '#/components/schemas/Address'
+            $ref: "#/components/schemas/Address"
         status:
-          $ref: '#/components/schemas/Supplier/definitions/supplierStatus'
+          $ref: "#/components/schemas/Supplier/definitions/supplierStatus"
         balance:
           type: number
           format: decimal
@@ -3260,7 +3258,7 @@ components:
           description: Default currency the supplier's transactional data is recorded in.
         sourceModifiedDate:
           allOf:
-            - $ref: '#/components/schemas/Connection/properties/created'
+            - $ref: "#/components/schemas/Connection/properties/created"
             - description: |-
                 The date when a record was last modified in the accounting software, usually by the business or a business process. For example, when payments are made against an invoice. 
 
@@ -3277,21 +3275,21 @@ components:
           type: object
           properties:
             supplierName:
-              $ref: '#/components/schemas/Supplier/properties/supplierName'
+              $ref: "#/components/schemas/Supplier/properties/supplierName"
             contactName:
-              $ref: '#/components/schemas/Supplier/properties/contactName'
+              $ref: "#/components/schemas/Supplier/properties/contactName"
             emailAddress:
-              $ref: '#/components/schemas/Supplier/properties/emailAddress'
+              $ref: "#/components/schemas/Supplier/properties/emailAddress"
             phone:
-              $ref: '#/components/schemas/Supplier/properties/phone'
+              $ref: "#/components/schemas/Supplier/properties/phone"
             addresses:
-              $ref: '#/components/schemas/Supplier/properties/addresses'
+              $ref: "#/components/schemas/Supplier/properties/addresses"
             status:
-              $ref: '#/components/schemas/Supplier/definitions/supplierStatus'
+              $ref: "#/components/schemas/Supplier/definitions/supplierStatus"
             balance:
-              $ref: '#/components/schemas/Supplier/properties/balance'
+              $ref: "#/components/schemas/Supplier/properties/balance"
             defaultCurrency:
-              $ref: '#/components/schemas/Supplier/properties/defaultCurrency'
+              $ref: "#/components/schemas/Supplier/properties/defaultCurrency"
           required:
             - supplierName
             - status
@@ -3324,9 +3322,9 @@ components:
             results:
               type: array
               items:
-                $ref: '#/components/schemas/Supplier'
+                $ref: "#/components/schemas/Supplier"
             pagination:
-              $ref: '#/components/schemas/Pagination'
+              $ref: "#/components/schemas/Pagination"
       examples:
         - id: C520FFD4-F6F6-4FC2-A6D2-5D7088B2B14F
           supplierName: Kelly's Industrial Supplies
@@ -3340,11 +3338,11 @@ components:
               city: Bakersfield
               region: California
               country: USA
-              postalcode: '93308'
+              postalcode: "93308"
           status: Active
           amount: 100
           defaultCurrency: GBP
-          sourceModifiedDate: '2022-10-23T00:00:00Z'
+          sourceModifiedDate: "2022-10-23T00:00:00Z"
   parameters:
     attachmentId:
       name: attachmentId
@@ -3364,7 +3362,7 @@ components:
         minimum: 1
         example: 1
         default: 1
-      description: 'Page number. [Read more](https://docs.codat.io/using-the-api/paging).'
+      description: "Page number. [Read more](https://docs.codat.io/using-the-api/paging)."
     pageSize:
       name: pageSize
       in: query
@@ -3375,7 +3373,7 @@ components:
         example: 100
         minimum: 1
         maximum: 5000
-      description: 'Number of records to return in a page. [Read more](https://docs.codat.io/using-the-api/paging).'
+      description: "Number of records to return in a page. [Read more](https://docs.codat.io/using-the-api/paging)."
     query:
       name: query
       in: query
@@ -3383,15 +3381,15 @@ components:
       schema:
         type: string
       example: id=e3334455-1aed-4e71-ab43-6bccf12092ee
-      description: 'Codat query string. [Read more](https://docs.codat.io/using-the-api/querying).'
+      description: "Codat query string. [Read more](https://docs.codat.io/using-the-api/querying)."
     orderBy:
       name: orderBy
       in: query
       required: false
       schema:
         type: string
-        example: '-modifiedDate'
-      description: 'Field to order results by. [Read more](https://docs.codat.io/using-the-api/ordering-results).'
+        example: "-modifiedDate"
+      description: "Field to order results by. [Read more](https://docs.codat.io/using-the-api/ordering-results)."
     billId:
       name: billId
       in: path
@@ -3439,14 +3437,14 @@ components:
       schema:
         type: string
       example: status=Archived
-      description: 'Codat query string allows you to filter by `status` (`status=Active||status=Archived`). [Learn more](https://docs.codat.io/using-the-api/querying) about Codat''s query string.'
+      description: "Codat query string allows you to filter by `status` (`status=Active||status=Archived`). [Learn more](https://docs.codat.io/using-the-api/querying) about Codat's query string."
   responses:
     BadRequest:
       description: The request made is not valid.
       content:
         application/json:
           schema:
-            $ref: '#/components/schemas/ErrorMessage'
+            $ref: "#/components/schemas/ErrorMessage"
           examples:
             Malformed query:
               value:
@@ -3461,7 +3459,7 @@ components:
       content:
         application/json:
           schema:
-            $ref: '#/components/schemas/ErrorMessage'
+            $ref: "#/components/schemas/ErrorMessage"
           examples:
             Malformed query:
               value:
@@ -3484,7 +3482,7 @@ components:
       content:
         application/json:
           schema:
-            $ref: '#/components/schemas/ErrorMessage'
+            $ref: "#/components/schemas/ErrorMessage"
           examples:
             Unauthorized:
               value:
@@ -3504,7 +3502,7 @@ components:
       content:
         application/json:
           schema:
-            $ref: '#/components/schemas/ErrorMessage'
+            $ref: "#/components/schemas/ErrorMessage"
           examples:
             Conflict:
               value:
@@ -3519,7 +3517,7 @@ components:
       content:
         application/json:
           schema:
-            $ref: '#/components/schemas/ErrorMessage'
+            $ref: "#/components/schemas/ErrorMessage"
           examples:
             Conflict:
               value:
@@ -3536,7 +3534,7 @@ components:
       content:
         application/json:
           schema:
-            $ref: '#/components/schemas/ErrorMessage'
+            $ref: "#/components/schemas/ErrorMessage"
           examples:
             Data connection not found:
               value:
@@ -3567,7 +3565,7 @@ components:
       content:
         application/json:
           schema:
-            $ref: '#/components/schemas/ErrorMessage'
+            $ref: "#/components/schemas/ErrorMessage"
           examples:
             Conflict:
               value:
@@ -3582,7 +3580,7 @@ components:
       content:
         application/json:
           schema:
-            $ref: '#/components/schemas/ErrorMessage'
+            $ref: "#/components/schemas/ErrorMessage"
           examples:
             Conflict:
               value:
@@ -3597,7 +3595,7 @@ components:
       content:
         application/json:
           schema:
-            $ref: '#/components/schemas/ErrorMessage'
+            $ref: "#/components/schemas/ErrorMessage"
           examples:
             Conflict:
               value:
@@ -3612,7 +3610,7 @@ components:
       content:
         application/json:
           schema:
-            $ref: '#/components/schemas/ErrorMessage'
+            $ref: "#/components/schemas/ErrorMessage"
           examples:
             Conflict:
               value:
@@ -3627,7 +3625,7 @@ components:
       content:
         application/json:
           schema:
-            $ref: '#/components/schemas/ErrorMessage'
+            $ref: "#/components/schemas/ErrorMessage"
           examples:
             Conflict:
               value:

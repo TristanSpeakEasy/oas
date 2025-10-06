@@ -486,8 +486,7 @@ paths:
                   syncId:
                     type: string
                 examples:
-                  Example 1:
-                    syncId: 1ad0695c-4566-4715-918c-adbb03eac81e
+                  - syncId: 1ad0695c-4566-4715-918c-adbb03eac81e
         '400':
           $ref: '#/components/responses/BadRequest'
         '401':
@@ -1437,17 +1436,15 @@ components:
       title: Updating Expense Transaction Request
       type: object
       examples:
-        Payment:
-          value:
-            type: Payment
-            issueDate: '2023-05-22T00:00:00+00:00'
-            currency: GBP
-            currencyRate: 1.18
-            notes: New notes
-            contactRef:
-              id: f5244103-5223-4b0a-857f-50566ac86c11
-              type: Supplier
-            merchantName: My Merchant
+        - type: Payment
+          issueDate: '2023-05-22T00:00:00+00:00'
+          currency: GBP
+          currencyRate: 1.18
+          notes: New notes
+          contactRef:
+            id: f5244103-5223-4b0a-857f-50566ac86c11
+            type: Supplier
+          merchantName: My Merchant
       properties:
         type:
           $ref: '#/components/schemas/UpdateExpenseRequest/definitions/expenseType'

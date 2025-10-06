@@ -103273,7 +103273,8 @@ components:
       required: true
       schema:
         type: string
-        examples:
+      examples:
+        example:
           $ref: '#/components/parameters/itemId/schema/examples'
       description: Unique identifier for a credit note.
     itemId:
@@ -103294,7 +103295,8 @@ components:
       required: true
       schema:
         type: string
-        examples:
+      examples:
+        example:
           $ref: '#/components/parameters/itemId/schema/examples'
       description: Unique identifier for an item receipt.
     paymentMethodId:
@@ -103327,7 +103329,8 @@ components:
       required: true
       schema:
         type: string
-        examples:
+      examples:
+        example:
           $ref: '#/components/parameters/itemId/schema/examples'
       description: Unique identifier for a purchase order.
     salesOrderId:
@@ -103336,7 +103339,8 @@ components:
       required: true
       schema:
         type: string
-        examples:
+      examples:
+        example:
           $ref: '#/components/parameters/itemId/schema/examples'
       description: Unique identifier for a sales order.
     taxRateId:

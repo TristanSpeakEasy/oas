@@ -13021,8 +13021,7 @@ components:
           type: string
           description: Unique identifier for the update expense sync.
       examples:
-        Example 1:
-          syncId: 1ad0695c-4566-4715-918c-adbb03eac81e
+        - syncId: 1ad0695c-4566-4715-918c-adbb03eac81e
     UpdateReimbursableExpenseTransactionRequest:
       title: Updating reimbursable expense transaction request
       type: object

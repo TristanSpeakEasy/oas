@@ -5454,7 +5454,8 @@ paths:
         required: true
         schema:
           type: string
-          examples:
+        examples:
+          example:
             $ref: '#/components/schemas/Order/allOf/0/properties/id/examples'
         description: Unique identifier for a tax component.
     get:
